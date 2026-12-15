@@ -1,24 +1,22 @@
 #validation, trackbased split, augmentation, split.json, normaliztion nmbr
 
 import json
-import os
 
 import torch
 import random
 
-import torchvision
 import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
 
 
-from skimage import io, transform
+
+
+
 from collections import defaultdict
 from pathlib import Path
 from PIL import Image
-from torchvision import datasets, transforms, utils
+from torchvision import datasets, transforms
 from torch.utils.data import DataLoader, Dataset
-from torchvision.transforms import v2
+
 
 
 
@@ -56,18 +54,18 @@ ROOT = root
 SPLIT_FILE = splitf
 
 
-def compute_mean_std(trai):
-    to_tensor = transforms.Compose([transforms.Resize((img_size, img_size)), transforms.ToTensor])
+def compute_mean_std(train):
+    to_tensor = transforms.Compose([transforms.Resize((img_size, img_size)), transforms.ToTensor()])
+
 
     total = torch.zeros(3)
     total_sq = torch.zeros(3)
 
     n = 0
 
-
     for path, _ in train:
 
-        x = to_tensor(image.open(root / path).convert("RGB"))
+        x = to_tensor(Image.open(root / path).convert("RGB"))
 
         total += x.sum(dim=(1, 2))
         total_sq += (x ** 2).sum(dim=(1, 2))
@@ -124,10 +122,13 @@ def make_split():
     img_dir = data / "gtsrb" / "GTSRB" / "Final_Test" / "Images"
     test = [[str((img_dir / fn).relative_to(root)), int(c)]
             for fn, c in zip(load["Filename"], load["ClassId"])]
-    #print(len(test), test[0])
+    #print(len(test), test[0])'
+
+    mean, std = compute_mean_std(train)
+
 
     splitf.parent.mkdir(exist_ok=True)
-    splitf.write_text(json.dumps({"train": train, "val": val, "test": test}))
+    splitf.write_text(json.dumps({"img_size": img_size, "mean": mean, "std": std, "train": train, "val": val, "test": test}))
     #print("saved")
 
 
@@ -189,3 +190,10 @@ def get_loaders(batch_size=64, num_workers=0):
 
 if __name__ == "__main__":
     make_split()
+
+    train_dl, val_dl, test_dl = get_loaders()
+    images, labels = next(iter(train_dl))
+
+
+    print(images.shape)
+    print(labels[:10])
