@@ -8,10 +8,14 @@ from torch import nn
 def conv_block(in_ch, out_ch, dropout):
 
     return nn.Sequential(
-        nn.ReLU(),
-        nn.MaxPool2d(2),
-        nn.Conv2d(in_ch, out_ch, kernel_size=3, padding=1),
-        nn.Conv2d(out_ch, out_ch, kernel_size=3, padding=1)
+        nn.ReLU(), #relu
+        nn.MaxPool2d(2), #pool
+        nn.Conv2d(in_ch, out_ch, kernel_size=3, padding=1), #conv
+        nn.BatchNorm2d(out_ch), #stabler
+        nn.ReLU(), #relu
+        nn.Conv2d(out_ch, out_ch, kernel_size=3, padding=1), #conv
+        nn.BatchNorm2d(out_ch), #stabler
+        nn.Dropout(dropout),
     )
 
 
@@ -23,12 +27,25 @@ class TrafficSignCNN(nn.Module):
         self.features = nn.Sequential(
 
             conv_block(3, 32, dropout_conv),
+            #(input + 2 x padding - kernel) / stride + 1
+            # 3 * 32 * 32
+            #pool = 3 * 16 * 16
+            #conv = 32 * 16 * 16
+            conv_block(32, 64, dropout_conv),
+            conv_block(64, 128, dropout_conv),
+            # conv = 128 * 4 * 4
         )
 
         self.classifier = nn.Sequential(
             nn.ReLU(),
+            # uses last conv 128 * 4  *4
+            nn.Flatten(),
+            #128 to 2048
+            nn.Linear(128, num_classes),
+            #2048 to 256
+            nn.ReLU(),
             nn.Dropout(dropout_fc),
-            nn.Linear(256, num_classes)
+            nn.Linear(256, num_classes),
         )
 
 
