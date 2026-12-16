@@ -41,7 +41,7 @@ class TrafficSignCNN(nn.Module):
             # uses last conv 128 * 4  *4
             nn.Flatten(),
             #128 to 2048
-            nn.Linear(128, num_classes),
+            nn.Linear(128 * 4 * 4, 256),
             #2048 to 256
             nn.ReLU(),
             nn.Dropout(dropout_fc),
