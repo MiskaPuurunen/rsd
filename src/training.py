@@ -189,8 +189,8 @@ def train():
  
         lr = optimizer.param_groups[0]["lr"]
 
-        print(f"epoch {epoch}/{args.epochs} | train loss {tr_loss:.4f} acc {tr_acc:.4f} | "
-              f"val loss {va_loss:.4f} acc {va_acc:.4f} | lr {lr:.1e} | {dt:.0f}s{saved}")
+        print(f"epoch {epoch}/{args.epochs} <> train loss {tr_loss:.4f} acc {tr_acc:.4f} <> "
+              f"val loss {va_loss:.4f} acc {va_acc:.4f} <> lr {lr:.1e} <> {dt:.0f}s{saved}")
  
     total = time.time() - start
  
@@ -201,7 +201,8 @@ def train():
     (resultsf / "cnn_history.json").write_text(json.dumps(history, indent=2))
     plot_history(history, resultsf / "cnn_curves.png")
  
-    print(f"done in {total / 60:.1f} min, best val acc {best_val_acc:.4f}")
+    print(f"Took {total / 60:.1f} min <> best val acc: {best_val_acc:.4f}")
+    print("\n")
     print("model:", modelf)
     print("curves:", resultsf / "cnn_curves.png")
  
