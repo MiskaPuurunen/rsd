@@ -1,4 +1,3 @@
-
 import argparse
 import json
 import time
@@ -112,6 +111,9 @@ def train():
     parser.add_argument("--dropout-conv", type=float, default=0.2)
     parser.add_argument("--dropout-fc", type=float, default=0.5)
 
+    parser.add_argument("--widths", type=int, nargs="+", default=[32, 64, 128])
+    parser.add_argument("--fc-size", type=int, default=256)
+
     parser.add_argument("--workers", type=int, default=0)
     parser.add_argument("--seed", type=int, default=42)
 
@@ -129,7 +131,7 @@ def train():
     print("train:", len(train_dl.dataset), "val:", len(val_dl.dataset))
 
  
-    model = TrafficSignCNN(NUM_CLASSES, args.dropout_conv, args.dropout_fc).to(device)
+    model = TrafficSignCNN(NUM_CLASSES, args.dropout_conv, args.dropout_fc, args.widths, args.fc_size).to(device)
     print("parameters:", count_paras(model))
  
     loss_fn = nn.CrossEntropyLoss()
@@ -180,6 +182,8 @@ def train():
                 "img_size": split["img_size"],
                 "dropout_conv": args.dropout_conv,
                 "dropout_fc": args.dropout_fc,
+                "widths": args.widths,
+                "fc_size": args.fc_size,
                 "epoch": epoch,
                 "val_acc": va_acc,
                 "hyperparams": vars(args),
@@ -202,10 +206,10 @@ def train():
     plot_history(history, resultsf / "cnn_curves.png")
  
     print(f"Took {total / 60:.1f} min <> best val acc: {best_val_acc:.4f}")
-    print("\n")
+    print("\n") 
     print("model:", modelf)
     print("curves:", resultsf / "cnn_curves.png")
  
  
 if __name__ == "__main__":
-    train() 
+    train()
