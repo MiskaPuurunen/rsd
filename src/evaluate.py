@@ -30,7 +30,7 @@ def split_fingerprint():
         
 #---------------------------------THE MAIN FUNCTION--------------------------------------
 
-def evaluate_model(y_true, y_pred, model_name, y_prob=None, interface_ms_per_image=None, train_time_s=None, n_params=None, extra=None, subset="test"):
+def evaluate_model(y_true, y_pred, model_name, y_prob=None, inference_ms_per_image=None, train_time_s=None, n_params=None, extra=None, subset="test"):
 
     y_true, y_pred = np.asarray(y_true), np.asarray(y_pred)
     out = RESULTS / model_name
@@ -49,7 +49,7 @@ def evaluate_model(y_true, y_pred, model_name, y_prob=None, interface_ms_per_ima
 
     if y_prob is not None:
         m["top3_accuracy"] = float(top_k_accuracy_score(y_true, np.asarray(y_prob), k=3, labels=LABELS))
-    if interface_ms_per_image is not None:
+    if inference_ms_per_image is not None:
         m["inference_ms_per_image"] = float(inference_ms_per_image)
     if train_time_s is not None:
         m["train_time_s"] = float(train_time_s)
@@ -62,8 +62,8 @@ def evaluate_model(y_true, y_pred, model_name, y_prob=None, interface_ms_per_ima
 
     cp, cr, cf, cn = precision_recall_fscore_support(y_true, y_pred, labels=LABELS, zero_division=0)
     per_class = pd.DataFrame({"class_id": LABELS, "sign": CLASS_NAMES, "test_images": cn, "precision": cp, "recall": cr, "f1": cf})
-    per_class_round(4).to_csv(out / "per_class.csv", index=False)
-    m["weakest_classes"] = [f"{int(row.class_id)} {row.sing} (F1 {row.f1:.3f})" for row in per_class.nsmallest(5, "f1").itertuples()]
+    per_class.round(4).to_csv(out / "per_class.csv", index=False)
+    m["weakest_classes"] = [f"{int(row.class_id)} {row.sign} (F1 {row.f1:.3f})" for row in per_class.nsmallest(5, "f1").itertuples()]
 
 
     cm =confusion_matrix(y_true, y_pred, labels=LABELS)
