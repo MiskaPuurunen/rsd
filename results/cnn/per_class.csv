@@ -1,0 +1,44 @@
+class_id,sign,test_images,precision,recall,f1
+0,Speed limit (20km/h),60,1.0,0.6167,0.7629
+1,Speed limit (30km/h),720,0.8591,0.9486,0.9017
+2,Speed limit (50km/h),750,0.9222,0.932,0.9271
+3,Speed limit (60km/h),450,0.9276,0.94,0.9338
+4,Speed limit (70km/h),660,0.965,0.9197,0.9418
+5,Speed limit (80km/h),630,0.8452,0.8667,0.8558
+6,End of speed limit (80km/h),150,0.9796,0.96,0.9697
+7,Speed limit (100km/h),450,0.9535,0.9111,0.9318
+8,Speed limit (120km/h),450,0.9351,0.9289,0.932
+9,No passing,480,0.9812,0.9771,0.9791
+10,No passing for vehicles over 3.5 t,660,0.9894,0.9909,0.9902
+11,Right-of-way at the next intersection,420,0.8892,0.8976,0.8934
+12,Priority road,690,0.9938,0.9304,0.9611
+13,Yield,720,0.989,0.9986,0.9938
+14,Stop,270,1.0,0.9926,0.9963
+15,No vehicles,210,1.0,0.8857,0.9394
+16,Vehicles over 3.5 t prohibited,150,1.0,1.0,1.0
+17,No entry,360,0.9944,0.9889,0.9916
+18,General caution,390,0.9373,0.7282,0.8196
+19,Dangerous curve to the left,60,0.68,0.5667,0.6182
+20,Dangerous curve to the right,90,0.7582,0.7667,0.7624
+21,Double curve,90,0.6941,0.6556,0.6743
+22,Bumpy road,120,0.9123,0.8667,0.8889
+23,Slippery road,150,0.6649,0.8467,0.7449
+24,Road narrows on the right,90,0.6509,0.7667,0.7041
+25,Road work,480,0.8798,0.9604,0.9183
+26,Traffic signals,180,0.7928,0.9778,0.8756
+27,Pedestrians,60,0.7561,0.5167,0.6139
+28,Children crossing,150,0.7186,0.9533,0.8195
+29,Bicycles crossing,90,0.9221,0.7889,0.8503
+30,Beware of ice/snow,150,0.728,0.6067,0.6618
+31,Wild animals crossing,270,0.9024,0.9593,0.93
+32,End of all speed and passing limits,60,0.6742,1.0,0.8054
+33,Turn right ahead,210,0.8936,1.0,0.9438
+34,Turn left ahead,120,0.9302,1.0,0.9639
+35,Ahead only,390,0.9974,0.9667,0.9818
+36,Go straight or right,120,0.9675,0.9917,0.9794
+37,Go straight or left,60,0.9677,1.0,0.9836
+38,Keep right,690,0.9955,0.9667,0.9809
+39,Keep left,90,0.9143,0.7111,0.8
+40,Roundabout mandatory,90,0.9556,0.9556,0.9556
+41,End of no passing,60,0.975,0.65,0.78
+42,End of no passing by vehicles over 3.5 t,90,1.0,0.9556,0.9773

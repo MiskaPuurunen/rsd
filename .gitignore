@@ -1,6 +1,7 @@
-cat << 'EOF' > .gitignore
 .venv/
 data/
 __pycache__/
 *.pyc
-EOF
+.DS_Store
+
+traditional_ml/*.joblib

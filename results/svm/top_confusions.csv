@@ -1,0 +1,21 @@
+true_id,true_sign,predicted_id,predicted_sign,count
+3,Speed limit (60km/h),2,Speed limit (50km/h),66
+5,Speed limit (80km/h),2,Speed limit (50km/h),60
+18,General caution,25,Road work,40
+8,Speed limit (120km/h),7,Speed limit (100km/h),40
+2,Speed limit (50km/h),5,Speed limit (80km/h),38
+1,Speed limit (30km/h),2,Speed limit (50km/h),38
+7,Speed limit (100km/h),8,Speed limit (120km/h),37
+3,Speed limit (60km/h),5,Speed limit (80km/h),31
+1,Speed limit (30km/h),5,Speed limit (80km/h),31
+30,Beware of ice/snow,11,Right-of-way at the next intersection,30
+11,Right-of-way at the next intersection,25,Road work,30
+26,Traffic signals,25,Road work,29
+25,Road work,11,Right-of-way at the next intersection,29
+18,General caution,26,Traffic signals,28
+30,Beware of ice/snow,25,Road work,27
+28,Children crossing,25,Road work,25
+22,Bumpy road,25,Road work,25
+24,Road narrows on the right,26,Traffic signals,20
+24,Road narrows on the right,11,Right-of-way at the next intersection,19
+8,Speed limit (120km/h),5,Speed limit (80km/h),19
