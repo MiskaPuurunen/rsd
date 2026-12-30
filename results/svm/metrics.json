@@ -1,0 +1,30 @@
+{
+  "model": "svm",
+  "evaluated_on": "test",
+  "n_images": 12630,
+  "accuracy": 0.8877276326207443,
+  "macro_precision": 0.9073615120639309,
+  "macro_recall": 0.8358683769793477,
+  "macro_f1": 0.8609213600778751,
+  "top3_accuracy": 0.9646080760095012,
+  "inference_ms_per_image": 47.855983649846166,
+  "train_time_s": 399.95762157440186,
+  "best_C": 10,
+  "gamma": "scale",
+  "best_val_acc": 0.8744525547445255,
+  "n_support_vectors": 18095,
+  "hyperparameter_search_time_s": 1709.6791939735413,
+  "features": "HOG {'orientations': 9, 'pixels_per_cell': (4, 4), 'cells_per_block': (2, 2), 'block_norm': 'L2-Hys'} on 32x32 CLAHE grayscale",
+  "split_fingerprint": {
+    "train": "ebe8232aa2bf",
+    "val": "680c79050c93",
+    "test": "f1b31c396347"
+  },
+  "weakest_classes": [
+    "30 Beware of ice/snow (F1 0.558)",
+    "24 Road narrows on the right (F1 0.627)",
+    "0 Speed limit (20km/h) (F1 0.652)",
+    "19 Dangerous curve to the left (F1 0.688)",
+    "22 Bumpy road (F1 0.722)"
+  ]
+}

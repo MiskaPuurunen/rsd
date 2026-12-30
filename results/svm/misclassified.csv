@@ -1,0 +1,1419 @@
+path,true_id,true_sign,predicted_id,predicted_sign,confidence
+data/gtsrb/GTSRB/Final_Test/Images/11028.ppm,40,Roundabout mandatory,3,Speed limit (60km/h),0.8667
+data/gtsrb/GTSRB/Final_Test/Images/10713.ppm,42,End of no passing by vehicles over 3.5 t,41,End of no passing,0.8231
+data/gtsrb/GTSRB/Final_Test/Images/00596.ppm,4,Speed limit (70km/h),2,Speed limit (50km/h),0.8003
+data/gtsrb/GTSRB/Final_Test/Images/05565.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.8001
+data/gtsrb/GTSRB/Final_Test/Images/01422.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.7848
+data/gtsrb/GTSRB/Final_Test/Images/08058.ppm,18,General caution,11,Right-of-way at the next intersection,0.7827
+data/gtsrb/GTSRB/Final_Test/Images/08250.ppm,35,Ahead only,4,Speed limit (70km/h),0.7825
+data/gtsrb/GTSRB/Final_Test/Images/08421.ppm,4,Speed limit (70km/h),5,Speed limit (80km/h),0.7822
+data/gtsrb/GTSRB/Final_Test/Images/05217.ppm,17,No entry,9,No passing,0.7727
+data/gtsrb/GTSRB/Final_Test/Images/03101.ppm,18,General caution,25,Road work,0.766
+data/gtsrb/GTSRB/Final_Test/Images/04506.ppm,2,Speed limit (50km/h),1,Speed limit (30km/h),0.7656
+data/gtsrb/GTSRB/Final_Test/Images/07144.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.7653
+data/gtsrb/GTSRB/Final_Test/Images/01019.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.7653
+data/gtsrb/GTSRB/Final_Test/Images/10468.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.7652
+data/gtsrb/GTSRB/Final_Test/Images/02893.ppm,22,Bumpy road,20,Dangerous curve to the right,0.7558
+data/gtsrb/GTSRB/Final_Test/Images/05600.ppm,28,Children crossing,25,Road work,0.7507
+data/gtsrb/GTSRB/Final_Test/Images/07695.ppm,40,Roundabout mandatory,12,Priority road,0.7418
+data/gtsrb/GTSRB/Final_Test/Images/11030.ppm,7,Speed limit (100km/h),1,Speed limit (30km/h),0.7405
+data/gtsrb/GTSRB/Final_Test/Images/00540.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.7405
+data/gtsrb/GTSRB/Final_Test/Images/01817.ppm,18,General caution,31,Wild animals crossing,0.7402
+data/gtsrb/GTSRB/Final_Test/Images/00492.ppm,4,Speed limit (70km/h),10,No passing for vehicles over 3.5 t,0.7397
+data/gtsrb/GTSRB/Final_Test/Images/06879.ppm,14,Stop,2,Speed limit (50km/h),0.7396
+data/gtsrb/GTSRB/Final_Test/Images/02158.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.739
+data/gtsrb/GTSRB/Final_Test/Images/00990.ppm,0,Speed limit (20km/h),8,Speed limit (120km/h),0.7389
+data/gtsrb/GTSRB/Final_Test/Images/01969.ppm,40,Roundabout mandatory,12,Priority road,0.7358
+data/gtsrb/GTSRB/Final_Test/Images/10980.ppm,37,Go straight or left,1,Speed limit (30km/h),0.7358
+data/gtsrb/GTSRB/Final_Test/Images/05108.ppm,35,Ahead only,32,End of all speed and passing limits,0.7351
+data/gtsrb/GTSRB/Final_Test/Images/09719.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.7349
+data/gtsrb/GTSRB/Final_Test/Images/12009.ppm,22,Bumpy road,25,Road work,0.7271
+data/gtsrb/GTSRB/Final_Test/Images/02425.ppm,18,General caution,25,Road work,0.7259
+data/gtsrb/GTSRB/Final_Test/Images/07927.ppm,35,Ahead only,4,Speed limit (70km/h),0.7257
+data/gtsrb/GTSRB/Final_Test/Images/08958.ppm,4,Speed limit (70km/h),38,Keep right,0.7255
+data/gtsrb/GTSRB/Final_Test/Images/10290.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.7253
+data/gtsrb/GTSRB/Final_Test/Images/08824.ppm,30,Beware of ice/snow,25,Road work,0.7251
+data/gtsrb/GTSRB/Final_Test/Images/00117.ppm,29,Bicycles crossing,22,Bumpy road,0.7251
+data/gtsrb/GTSRB/Final_Test/Images/10429.ppm,2,Speed limit (50km/h),1,Speed limit (30km/h),0.7249
+data/gtsrb/GTSRB/Final_Test/Images/01524.ppm,30,Beware of ice/snow,25,Road work,0.7249
+data/gtsrb/GTSRB/Final_Test/Images/05779.ppm,30,Beware of ice/snow,22,Bumpy road,0.7247
+data/gtsrb/GTSRB/Final_Test/Images/02016.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.7247
+data/gtsrb/GTSRB/Final_Test/Images/05963.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.7246
+data/gtsrb/GTSRB/Final_Test/Images/10714.ppm,18,General caution,25,Road work,0.7246
+data/gtsrb/GTSRB/Final_Test/Images/02398.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.7245
+data/gtsrb/GTSRB/Final_Test/Images/07961.ppm,14,Stop,8,Speed limit (120km/h),0.7245
+data/gtsrb/GTSRB/Final_Test/Images/09550.ppm,29,Bicycles crossing,30,Beware of ice/snow,0.7245
+data/gtsrb/GTSRB/Final_Test/Images/10536.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.7244
+data/gtsrb/GTSRB/Final_Test/Images/10381.ppm,0,Speed limit (20km/h),2,Speed limit (50km/h),0.7244
+data/gtsrb/GTSRB/Final_Test/Images/03922.ppm,0,Speed limit (20km/h),4,Speed limit (70km/h),0.7243
+data/gtsrb/GTSRB/Final_Test/Images/02828.ppm,14,Stop,4,Speed limit (70km/h),0.7242
+data/gtsrb/GTSRB/Final_Test/Images/11812.ppm,0,Speed limit (20km/h),8,Speed limit (120km/h),0.7242
+data/gtsrb/GTSRB/Final_Test/Images/02725.ppm,35,Ahead only,15,No vehicles,0.715
+data/gtsrb/GTSRB/Final_Test/Images/10546.ppm,1,Speed limit (30km/h),12,Priority road,0.7046
+data/gtsrb/GTSRB/Final_Test/Images/08677.ppm,26,Traffic signals,25,Road work,0.7029
+data/gtsrb/GTSRB/Final_Test/Images/10995.ppm,18,General caution,25,Road work,0.7013
+data/gtsrb/GTSRB/Final_Test/Images/12223.ppm,19,Dangerous curve to the left,21,Double curve,0.7005
+data/gtsrb/GTSRB/Final_Test/Images/06200.ppm,26,Traffic signals,11,Right-of-way at the next intersection,0.6995
+data/gtsrb/GTSRB/Final_Test/Images/03804.ppm,20,Dangerous curve to the right,11,Right-of-way at the next intersection,0.6993
+data/gtsrb/GTSRB/Final_Test/Images/10328.ppm,18,General caution,23,Slippery road,0.6991
+data/gtsrb/GTSRB/Final_Test/Images/02017.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6991
+data/gtsrb/GTSRB/Final_Test/Images/08799.ppm,25,Road work,11,Right-of-way at the next intersection,0.6988
+data/gtsrb/GTSRB/Final_Test/Images/00087.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.6985
+data/gtsrb/GTSRB/Final_Test/Images/00078.ppm,25,Road work,11,Right-of-way at the next intersection,0.6985
+data/gtsrb/GTSRB/Final_Test/Images/02980.ppm,41,End of no passing,2,Speed limit (50km/h),0.6983
+data/gtsrb/GTSRB/Final_Test/Images/00499.ppm,40,Roundabout mandatory,2,Speed limit (50km/h),0.6983
+data/gtsrb/GTSRB/Final_Test/Images/10210.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.698
+data/gtsrb/GTSRB/Final_Test/Images/07435.ppm,11,Right-of-way at the next intersection,25,Road work,0.698
+data/gtsrb/GTSRB/Final_Test/Images/12276.ppm,42,End of no passing by vehicles over 3.5 t,35,Ahead only,0.6979
+data/gtsrb/GTSRB/Final_Test/Images/08736.ppm,5,Speed limit (80km/h),9,No passing,0.6979
+data/gtsrb/GTSRB/Final_Test/Images/05519.ppm,28,Children crossing,25,Road work,0.6978
+data/gtsrb/GTSRB/Final_Test/Images/08208.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.6977
+data/gtsrb/GTSRB/Final_Test/Images/08344.ppm,40,Roundabout mandatory,2,Speed limit (50km/h),0.6977
+data/gtsrb/GTSRB/Final_Test/Images/05902.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6976
+data/gtsrb/GTSRB/Final_Test/Images/04767.ppm,17,No entry,9,No passing,0.6976
+data/gtsrb/GTSRB/Final_Test/Images/04756.ppm,18,General caution,25,Road work,0.6976
+data/gtsrb/GTSRB/Final_Test/Images/01364.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6975
+data/gtsrb/GTSRB/Final_Test/Images/12518.ppm,18,General caution,25,Road work,0.6975
+data/gtsrb/GTSRB/Final_Test/Images/05264.ppm,10,No passing for vehicles over 3.5 t,23,Slippery road,0.6975
+data/gtsrb/GTSRB/Final_Test/Images/01753.ppm,18,General caution,26,Traffic signals,0.6974
+data/gtsrb/GTSRB/Final_Test/Images/09042.ppm,3,Speed limit (60km/h),1,Speed limit (30km/h),0.6974
+data/gtsrb/GTSRB/Final_Test/Images/03439.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6974
+data/gtsrb/GTSRB/Final_Test/Images/10454.ppm,5,Speed limit (80km/h),40,Roundabout mandatory,0.6974
+data/gtsrb/GTSRB/Final_Test/Images/10999.ppm,24,Road narrows on the right,26,Traffic signals,0.6973
+data/gtsrb/GTSRB/Final_Test/Images/04434.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.6973
+data/gtsrb/GTSRB/Final_Test/Images/07038.ppm,7,Speed limit (100km/h),1,Speed limit (30km/h),0.6972
+data/gtsrb/GTSRB/Final_Test/Images/10095.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6972
+data/gtsrb/GTSRB/Final_Test/Images/00582.ppm,7,Speed limit (100km/h),4,Speed limit (70km/h),0.6972
+data/gtsrb/GTSRB/Final_Test/Images/00788.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6972
+data/gtsrb/GTSRB/Final_Test/Images/09175.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6971
+data/gtsrb/GTSRB/Final_Test/Images/08261.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6971
+data/gtsrb/GTSRB/Final_Test/Images/03704.ppm,40,Roundabout mandatory,18,General caution,0.697
+data/gtsrb/GTSRB/Final_Test/Images/04245.ppm,5,Speed limit (80km/h),4,Speed limit (70km/h),0.697
+data/gtsrb/GTSRB/Final_Test/Images/11012.ppm,30,Beware of ice/snow,20,Dangerous curve to the right,0.697
+data/gtsrb/GTSRB/Final_Test/Images/08505.ppm,37,Go straight or left,35,Ahead only,0.6969
+data/gtsrb/GTSRB/Final_Test/Images/11249.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6969
+data/gtsrb/GTSRB/Final_Test/Images/05776.ppm,7,Speed limit (100km/h),1,Speed limit (30km/h),0.695
+data/gtsrb/GTSRB/Final_Test/Images/11201.ppm,41,End of no passing,2,Speed limit (50km/h),0.6927
+data/gtsrb/GTSRB/Final_Test/Images/00477.ppm,36,Go straight or right,38,Keep right,0.6905
+data/gtsrb/GTSRB/Final_Test/Images/11020.ppm,33,Turn right ahead,32,End of all speed and passing limits,0.6881
+data/gtsrb/GTSRB/Final_Test/Images/07593.ppm,26,Traffic signals,25,Road work,0.6837
+data/gtsrb/GTSRB/Final_Test/Images/03815.ppm,35,Ahead only,25,Road work,0.6832
+data/gtsrb/GTSRB/Final_Test/Images/09364.ppm,33,Turn right ahead,32,End of all speed and passing limits,0.6822
+data/gtsrb/GTSRB/Final_Test/Images/04317.ppm,11,Right-of-way at the next intersection,25,Road work,0.6805
+data/gtsrb/GTSRB/Final_Test/Images/02388.ppm,31,Wild animals crossing,10,No passing for vehicles over 3.5 t,0.6784
+data/gtsrb/GTSRB/Final_Test/Images/10204.ppm,21,Double curve,11,Right-of-way at the next intersection,0.6777
+data/gtsrb/GTSRB/Final_Test/Images/12390.ppm,4,Speed limit (70km/h),33,Turn right ahead,0.6775
+data/gtsrb/GTSRB/Final_Test/Images/08030.ppm,35,Ahead only,4,Speed limit (70km/h),0.677
+data/gtsrb/GTSRB/Final_Test/Images/09170.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6765
+data/gtsrb/GTSRB/Final_Test/Images/04271.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6762
+data/gtsrb/GTSRB/Final_Test/Images/03577.ppm,8,Speed limit (120km/h),38,Keep right,0.6762
+data/gtsrb/GTSRB/Final_Test/Images/12066.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6754
+data/gtsrb/GTSRB/Final_Test/Images/06069.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6752
+data/gtsrb/GTSRB/Final_Test/Images/10100.ppm,27,Pedestrians,31,Wild animals crossing,0.6752
+data/gtsrb/GTSRB/Final_Test/Images/07684.ppm,1,Speed limit (30km/h),6,End of speed limit (80km/h),0.6735
+data/gtsrb/GTSRB/Final_Test/Images/09080.ppm,4,Speed limit (70km/h),5,Speed limit (80km/h),0.6724
+data/gtsrb/GTSRB/Final_Test/Images/09593.ppm,42,End of no passing by vehicles over 3.5 t,41,End of no passing,0.6716
+data/gtsrb/GTSRB/Final_Test/Images/04736.ppm,7,Speed limit (100km/h),12,Priority road,0.67
+data/gtsrb/GTSRB/Final_Test/Images/10832.ppm,22,Bumpy road,25,Road work,0.6687
+data/gtsrb/GTSRB/Final_Test/Images/07575.ppm,42,End of no passing by vehicles over 3.5 t,9,No passing,0.6686
+data/gtsrb/GTSRB/Final_Test/Images/03907.ppm,17,No entry,9,No passing,0.6686
+data/gtsrb/GTSRB/Final_Test/Images/12434.ppm,16,Vehicles over 3.5 t prohibited,10,No passing for vehicles over 3.5 t,0.6681
+data/gtsrb/GTSRB/Final_Test/Images/03012.ppm,27,Pedestrians,25,Road work,0.668
+data/gtsrb/GTSRB/Final_Test/Images/06645.ppm,21,Double curve,30,Beware of ice/snow,0.6678
+data/gtsrb/GTSRB/Final_Test/Images/02716.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6673
+data/gtsrb/GTSRB/Final_Test/Images/05134.ppm,22,Bumpy road,25,Road work,0.6673
+data/gtsrb/GTSRB/Final_Test/Images/02316.ppm,21,Double curve,31,Wild animals crossing,0.6672
+data/gtsrb/GTSRB/Final_Test/Images/10401.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6671
+data/gtsrb/GTSRB/Final_Test/Images/10337.ppm,11,Right-of-way at the next intersection,25,Road work,0.667
+data/gtsrb/GTSRB/Final_Test/Images/08374.ppm,9,No passing,10,No passing for vehicles over 3.5 t,0.6669
+data/gtsrb/GTSRB/Final_Test/Images/01186.ppm,22,Bumpy road,25,Road work,0.6669
+data/gtsrb/GTSRB/Final_Test/Images/06291.ppm,8,Speed limit (120km/h),10,No passing for vehicles over 3.5 t,0.6668
+data/gtsrb/GTSRB/Final_Test/Images/11238.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6667
+data/gtsrb/GTSRB/Final_Test/Images/01634.ppm,20,Dangerous curve to the right,25,Road work,0.6647
+data/gtsrb/GTSRB/Final_Test/Images/03752.ppm,28,Children crossing,25,Road work,0.6642
+data/gtsrb/GTSRB/Final_Test/Images/02002.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.6639
+data/gtsrb/GTSRB/Final_Test/Images/03234.ppm,18,General caution,25,Road work,0.6637
+data/gtsrb/GTSRB/Final_Test/Images/05641.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6637
+data/gtsrb/GTSRB/Final_Test/Images/07164.ppm,18,General caution,11,Right-of-way at the next intersection,0.6637
+data/gtsrb/GTSRB/Final_Test/Images/08281.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6634
+data/gtsrb/GTSRB/Final_Test/Images/10805.ppm,2,Speed limit (50km/h),40,Roundabout mandatory,0.6632
+data/gtsrb/GTSRB/Final_Test/Images/07896.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6632
+data/gtsrb/GTSRB/Final_Test/Images/07623.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6632
+data/gtsrb/GTSRB/Final_Test/Images/10156.ppm,22,Bumpy road,30,Beware of ice/snow,0.6632
+data/gtsrb/GTSRB/Final_Test/Images/11872.ppm,35,Ahead only,6,End of speed limit (80km/h),0.6631
+data/gtsrb/GTSRB/Final_Test/Images/04926.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6631
+data/gtsrb/GTSRB/Final_Test/Images/08372.ppm,33,Turn right ahead,12,Priority road,0.6629
+data/gtsrb/GTSRB/Final_Test/Images/12178.ppm,3,Speed limit (60km/h),12,Priority road,0.6575
+data/gtsrb/GTSRB/Final_Test/Images/05576.ppm,4,Speed limit (70km/h),12,Priority road,0.6562
+data/gtsrb/GTSRB/Final_Test/Images/08321.ppm,3,Speed limit (60km/h),1,Speed limit (30km/h),0.6561
+data/gtsrb/GTSRB/Final_Test/Images/07122.ppm,41,End of no passing,9,No passing,0.656
+data/gtsrb/GTSRB/Final_Test/Images/08355.ppm,31,Wild animals crossing,5,Speed limit (80km/h),0.6557
+data/gtsrb/GTSRB/Final_Test/Images/01761.ppm,37,Go straight or left,2,Speed limit (50km/h),0.6556
+data/gtsrb/GTSRB/Final_Test/Images/11128.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.6556
+data/gtsrb/GTSRB/Final_Test/Images/03702.ppm,22,Bumpy road,20,Dangerous curve to the right,0.6556
+data/gtsrb/GTSRB/Final_Test/Images/07327.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6556
+data/gtsrb/GTSRB/Final_Test/Images/10676.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6556
+data/gtsrb/GTSRB/Final_Test/Images/02072.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6554
+data/gtsrb/GTSRB/Final_Test/Images/12349.ppm,37,Go straight or left,35,Ahead only,0.6553
+data/gtsrb/GTSRB/Final_Test/Images/00712.ppm,11,Right-of-way at the next intersection,25,Road work,0.6552
+data/gtsrb/GTSRB/Final_Test/Images/10177.ppm,18,General caution,25,Road work,0.6552
+data/gtsrb/GTSRB/Final_Test/Images/10013.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.6551
+data/gtsrb/GTSRB/Final_Test/Images/10276.ppm,21,Double curve,31,Wild animals crossing,0.6551
+data/gtsrb/GTSRB/Final_Test/Images/03858.ppm,4,Speed limit (70km/h),8,Speed limit (120km/h),0.655
+data/gtsrb/GTSRB/Final_Test/Images/07714.ppm,25,Road work,11,Right-of-way at the next intersection,0.655
+data/gtsrb/GTSRB/Final_Test/Images/02660.ppm,30,Beware of ice/snow,28,Children crossing,0.655
+data/gtsrb/GTSRB/Final_Test/Images/00176.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.655
+data/gtsrb/GTSRB/Final_Test/Images/06883.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6549
+data/gtsrb/GTSRB/Final_Test/Images/07967.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6549
+data/gtsrb/GTSRB/Final_Test/Images/11613.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6548
+data/gtsrb/GTSRB/Final_Test/Images/06199.ppm,6,End of speed limit (80km/h),4,Speed limit (70km/h),0.6548
+data/gtsrb/GTSRB/Final_Test/Images/08028.ppm,3,Speed limit (60km/h),12,Priority road,0.6548
+data/gtsrb/GTSRB/Final_Test/Images/06451.ppm,5,Speed limit (80km/h),4,Speed limit (70km/h),0.6547
+data/gtsrb/GTSRB/Final_Test/Images/02376.ppm,4,Speed limit (70km/h),5,Speed limit (80km/h),0.6546
+data/gtsrb/GTSRB/Final_Test/Images/07461.ppm,30,Beware of ice/snow,22,Bumpy road,0.6546
+data/gtsrb/GTSRB/Final_Test/Images/07423.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6546
+data/gtsrb/GTSRB/Final_Test/Images/09209.ppm,5,Speed limit (80km/h),7,Speed limit (100km/h),0.6546
+data/gtsrb/GTSRB/Final_Test/Images/11724.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6546
+data/gtsrb/GTSRB/Final_Test/Images/05581.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6545
+data/gtsrb/GTSRB/Final_Test/Images/07266.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6545
+data/gtsrb/GTSRB/Final_Test/Images/02240.ppm,1,Speed limit (30km/h),3,Speed limit (60km/h),0.6545
+data/gtsrb/GTSRB/Final_Test/Images/12150.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6544
+data/gtsrb/GTSRB/Final_Test/Images/12283.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6543
+data/gtsrb/GTSRB/Final_Test/Images/09792.ppm,21,Double curve,11,Right-of-way at the next intersection,0.6537
+data/gtsrb/GTSRB/Final_Test/Images/11564.ppm,30,Beware of ice/snow,25,Road work,0.6535
+data/gtsrb/GTSRB/Final_Test/Images/01947.ppm,18,General caution,25,Road work,0.6535
+data/gtsrb/GTSRB/Final_Test/Images/08187.ppm,26,Traffic signals,25,Road work,0.6523
+data/gtsrb/GTSRB/Final_Test/Images/10729.ppm,35,Ahead only,33,Turn right ahead,0.6514
+data/gtsrb/GTSRB/Final_Test/Images/07305.ppm,42,End of no passing by vehicles over 3.5 t,33,Turn right ahead,0.6509
+data/gtsrb/GTSRB/Final_Test/Images/12226.ppm,26,Traffic signals,25,Road work,0.6507
+data/gtsrb/GTSRB/Final_Test/Images/02109.ppm,30,Beware of ice/snow,31,Wild animals crossing,0.6499
+data/gtsrb/GTSRB/Final_Test/Images/08556.ppm,35,Ahead only,40,Roundabout mandatory,0.6498
+data/gtsrb/GTSRB/Final_Test/Images/11954.ppm,14,Stop,4,Speed limit (70km/h),0.6496
+data/gtsrb/GTSRB/Final_Test/Images/04306.ppm,15,No vehicles,35,Ahead only,0.6494
+data/gtsrb/GTSRB/Final_Test/Images/02731.ppm,25,Road work,11,Right-of-way at the next intersection,0.6488
+data/gtsrb/GTSRB/Final_Test/Images/04122.ppm,20,Dangerous curve to the right,25,Road work,0.6488
+data/gtsrb/GTSRB/Final_Test/Images/10512.ppm,28,Children crossing,25,Road work,0.6484
+data/gtsrb/GTSRB/Final_Test/Images/06044.ppm,10,No passing for vehicles over 3.5 t,5,Speed limit (80km/h),0.6482
+data/gtsrb/GTSRB/Final_Test/Images/10749.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6481
+data/gtsrb/GTSRB/Final_Test/Images/02423.ppm,22,Bumpy road,25,Road work,0.6481
+data/gtsrb/GTSRB/Final_Test/Images/09643.ppm,14,Stop,2,Speed limit (50km/h),0.6479
+data/gtsrb/GTSRB/Final_Test/Images/06693.ppm,41,End of no passing,5,Speed limit (80km/h),0.6478
+data/gtsrb/GTSRB/Final_Test/Images/10425.ppm,21,Double curve,23,Slippery road,0.6477
+data/gtsrb/GTSRB/Final_Test/Images/00576.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6476
+data/gtsrb/GTSRB/Final_Test/Images/08130.ppm,25,Road work,11,Right-of-way at the next intersection,0.6475
+data/gtsrb/GTSRB/Final_Test/Images/11808.ppm,19,Dangerous curve to the left,23,Slippery road,0.6475
+data/gtsrb/GTSRB/Final_Test/Images/05924.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6474
+data/gtsrb/GTSRB/Final_Test/Images/10344.ppm,33,Turn right ahead,32,End of all speed and passing limits,0.6473
+data/gtsrb/GTSRB/Final_Test/Images/08007.ppm,26,Traffic signals,25,Road work,0.6469
+data/gtsrb/GTSRB/Final_Test/Images/12363.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.6468
+data/gtsrb/GTSRB/Final_Test/Images/04753.ppm,26,Traffic signals,31,Wild animals crossing,0.6467
+data/gtsrb/GTSRB/Final_Test/Images/10281.ppm,37,Go straight or left,35,Ahead only,0.6464
+data/gtsrb/GTSRB/Final_Test/Images/09036.ppm,28,Children crossing,11,Right-of-way at the next intersection,0.6464
+data/gtsrb/GTSRB/Final_Test/Images/09087.ppm,18,General caution,2,Speed limit (50km/h),0.6463
+data/gtsrb/GTSRB/Final_Test/Images/02879.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6462
+data/gtsrb/GTSRB/Final_Test/Images/01462.ppm,42,End of no passing by vehicles over 3.5 t,41,End of no passing,0.6461
+data/gtsrb/GTSRB/Final_Test/Images/11344.ppm,42,End of no passing by vehicles over 3.5 t,9,No passing,0.6459
+data/gtsrb/GTSRB/Final_Test/Images/07411.ppm,37,Go straight or left,12,Priority road,0.6457
+data/gtsrb/GTSRB/Final_Test/Images/02228.ppm,26,Traffic signals,25,Road work,0.6456
+data/gtsrb/GTSRB/Final_Test/Images/06255.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6456
+data/gtsrb/GTSRB/Final_Test/Images/06768.ppm,24,Road narrows on the right,26,Traffic signals,0.6455
+data/gtsrb/GTSRB/Final_Test/Images/06439.ppm,9,No passing,10,No passing for vehicles over 3.5 t,0.6455
+data/gtsrb/GTSRB/Final_Test/Images/06766.ppm,18,General caution,23,Slippery road,0.6455
+data/gtsrb/GTSRB/Final_Test/Images/08862.ppm,23,Slippery road,28,Children crossing,0.6454
+data/gtsrb/GTSRB/Final_Test/Images/06787.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6453
+data/gtsrb/GTSRB/Final_Test/Images/02789.ppm,21,Double curve,23,Slippery road,0.6453
+data/gtsrb/GTSRB/Final_Test/Images/04932.ppm,42,End of no passing by vehicles over 3.5 t,41,End of no passing,0.6452
+data/gtsrb/GTSRB/Final_Test/Images/02577.ppm,4,Speed limit (70km/h),2,Speed limit (50km/h),0.6451
+data/gtsrb/GTSRB/Final_Test/Images/08150.ppm,35,Ahead only,25,Road work,0.6451
+data/gtsrb/GTSRB/Final_Test/Images/08108.ppm,11,Right-of-way at the next intersection,25,Road work,0.6451
+data/gtsrb/GTSRB/Final_Test/Images/10300.ppm,7,Speed limit (100km/h),2,Speed limit (50km/h),0.645
+data/gtsrb/GTSRB/Final_Test/Images/04190.ppm,11,Right-of-way at the next intersection,25,Road work,0.6449
+data/gtsrb/GTSRB/Final_Test/Images/05521.ppm,6,End of speed limit (80km/h),12,Priority road,0.6449
+data/gtsrb/GTSRB/Final_Test/Images/04314.ppm,26,Traffic signals,25,Road work,0.6448
+data/gtsrb/GTSRB/Final_Test/Images/03303.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.6448
+data/gtsrb/GTSRB/Final_Test/Images/08492.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.6448
+data/gtsrb/GTSRB/Final_Test/Images/00626.ppm,28,Children crossing,25,Road work,0.6447
+data/gtsrb/GTSRB/Final_Test/Images/02839.ppm,28,Children crossing,11,Right-of-way at the next intersection,0.6447
+data/gtsrb/GTSRB/Final_Test/Images/04185.ppm,21,Double curve,11,Right-of-way at the next intersection,0.6447
+data/gtsrb/GTSRB/Final_Test/Images/00394.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6446
+data/gtsrb/GTSRB/Final_Test/Images/06221.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6445
+data/gtsrb/GTSRB/Final_Test/Images/03245.ppm,9,No passing,10,No passing for vehicles over 3.5 t,0.6445
+data/gtsrb/GTSRB/Final_Test/Images/07848.ppm,40,Roundabout mandatory,7,Speed limit (100km/h),0.6443
+data/gtsrb/GTSRB/Final_Test/Images/10779.ppm,21,Double curve,31,Wild animals crossing,0.6441
+data/gtsrb/GTSRB/Final_Test/Images/07837.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.644
+data/gtsrb/GTSRB/Final_Test/Images/05799.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.6438
+data/gtsrb/GTSRB/Final_Test/Images/11268.ppm,11,Right-of-way at the next intersection,25,Road work,0.6438
+data/gtsrb/GTSRB/Final_Test/Images/04946.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6438
+data/gtsrb/GTSRB/Final_Test/Images/04152.ppm,9,No passing,10,No passing for vehicles over 3.5 t,0.6437
+data/gtsrb/GTSRB/Final_Test/Images/03630.ppm,35,Ahead only,15,No vehicles,0.6437
+data/gtsrb/GTSRB/Final_Test/Images/08510.ppm,30,Beware of ice/snow,25,Road work,0.6437
+data/gtsrb/GTSRB/Final_Test/Images/00604.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6436
+data/gtsrb/GTSRB/Final_Test/Images/03478.ppm,11,Right-of-way at the next intersection,25,Road work,0.6436
+data/gtsrb/GTSRB/Final_Test/Images/11650.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6436
+data/gtsrb/GTSRB/Final_Test/Images/11608.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6435
+data/gtsrb/GTSRB/Final_Test/Images/09757.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6435
+data/gtsrb/GTSRB/Final_Test/Images/01788.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6435
+data/gtsrb/GTSRB/Final_Test/Images/10438.ppm,10,No passing for vehicles over 3.5 t,7,Speed limit (100km/h),0.6435
+data/gtsrb/GTSRB/Final_Test/Images/08960.ppm,42,End of no passing by vehicles over 3.5 t,9,No passing,0.6434
+data/gtsrb/GTSRB/Final_Test/Images/11513.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6434
+data/gtsrb/GTSRB/Final_Test/Images/12024.ppm,26,Traffic signals,25,Road work,0.6434
+data/gtsrb/GTSRB/Final_Test/Images/11987.ppm,9,No passing,10,No passing for vehicles over 3.5 t,0.6434
+data/gtsrb/GTSRB/Final_Test/Images/07700.ppm,30,Beware of ice/snow,20,Dangerous curve to the right,0.6434
+data/gtsrb/GTSRB/Final_Test/Images/04284.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6433
+data/gtsrb/GTSRB/Final_Test/Images/02324.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6433
+data/gtsrb/GTSRB/Final_Test/Images/05097.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.6432
+data/gtsrb/GTSRB/Final_Test/Images/08126.ppm,30,Beware of ice/snow,25,Road work,0.6418
+data/gtsrb/GTSRB/Final_Test/Images/07506.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.6416
+data/gtsrb/GTSRB/Final_Test/Images/04739.ppm,7,Speed limit (100km/h),1,Speed limit (30km/h),0.6413
+data/gtsrb/GTSRB/Final_Test/Images/02154.ppm,1,Speed limit (30km/h),38,Keep right,0.6413
+data/gtsrb/GTSRB/Final_Test/Images/07181.ppm,22,Bumpy road,25,Road work,0.6412
+data/gtsrb/GTSRB/Final_Test/Images/04511.ppm,30,Beware of ice/snow,25,Road work,0.6412
+data/gtsrb/GTSRB/Final_Test/Images/05562.ppm,26,Traffic signals,25,Road work,0.6411
+data/gtsrb/GTSRB/Final_Test/Images/10584.ppm,30,Beware of ice/snow,25,Road work,0.641
+data/gtsrb/GTSRB/Final_Test/Images/11173.ppm,30,Beware of ice/snow,25,Road work,0.6409
+data/gtsrb/GTSRB/Final_Test/Images/02326.ppm,19,Dangerous curve to the left,23,Slippery road,0.6408
+data/gtsrb/GTSRB/Final_Test/Images/08482.ppm,11,Right-of-way at the next intersection,26,Traffic signals,0.6408
+data/gtsrb/GTSRB/Final_Test/Images/02751.ppm,24,Road narrows on the right,18,General caution,0.6407
+data/gtsrb/GTSRB/Final_Test/Images/01245.ppm,28,Children crossing,25,Road work,0.6407
+data/gtsrb/GTSRB/Final_Test/Images/05892.ppm,13,Yield,25,Road work,0.6407
+data/gtsrb/GTSRB/Final_Test/Images/04972.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6407
+data/gtsrb/GTSRB/Final_Test/Images/05095.ppm,22,Bumpy road,25,Road work,0.6407
+data/gtsrb/GTSRB/Final_Test/Images/12396.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6406
+data/gtsrb/GTSRB/Final_Test/Images/11708.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6405
+data/gtsrb/GTSRB/Final_Test/Images/11619.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6405
+data/gtsrb/GTSRB/Final_Test/Images/10783.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6405
+data/gtsrb/GTSRB/Final_Test/Images/11084.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6405
+data/gtsrb/GTSRB/Final_Test/Images/10357.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6405
+data/gtsrb/GTSRB/Final_Test/Images/11675.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6405
+data/gtsrb/GTSRB/Final_Test/Images/04226.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6404
+data/gtsrb/GTSRB/Final_Test/Images/07464.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6404
+data/gtsrb/GTSRB/Final_Test/Images/00045.ppm,25,Road work,11,Right-of-way at the next intersection,0.6404
+data/gtsrb/GTSRB/Final_Test/Images/08587.ppm,26,Traffic signals,25,Road work,0.6404
+data/gtsrb/GTSRB/Final_Test/Images/06081.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6404
+data/gtsrb/GTSRB/Final_Test/Images/04332.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.6404
+data/gtsrb/GTSRB/Final_Test/Images/02630.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6404
+data/gtsrb/GTSRB/Final_Test/Images/12552.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6403
+data/gtsrb/GTSRB/Final_Test/Images/01204.ppm,3,Speed limit (60km/h),12,Priority road,0.6403
+data/gtsrb/GTSRB/Final_Test/Images/01968.ppm,1,Speed limit (30km/h),15,No vehicles,0.6402
+data/gtsrb/GTSRB/Final_Test/Images/08534.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6402
+data/gtsrb/GTSRB/Final_Test/Images/04333.ppm,0,Speed limit (20km/h),4,Speed limit (70km/h),0.6402
+data/gtsrb/GTSRB/Final_Test/Images/06919.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6402
+data/gtsrb/GTSRB/Final_Test/Images/09812.ppm,11,Right-of-way at the next intersection,28,Children crossing,0.6401
+data/gtsrb/GTSRB/Final_Test/Images/01755.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6401
+data/gtsrb/GTSRB/Final_Test/Images/09029.ppm,5,Speed limit (80km/h),7,Speed limit (100km/h),0.6399
+data/gtsrb/GTSRB/Final_Test/Images/06321.ppm,42,End of no passing by vehicles over 3.5 t,41,End of no passing,0.6399
+data/gtsrb/GTSRB/Final_Test/Images/03930.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6398
+data/gtsrb/GTSRB/Final_Test/Images/11825.ppm,26,Traffic signals,25,Road work,0.6396
+data/gtsrb/GTSRB/Final_Test/Images/00496.ppm,30,Beware of ice/snow,25,Road work,0.6395
+data/gtsrb/GTSRB/Final_Test/Images/08105.ppm,12,Priority road,2,Speed limit (50km/h),0.6395
+data/gtsrb/GTSRB/Final_Test/Images/12008.ppm,22,Bumpy road,30,Beware of ice/snow,0.6394
+data/gtsrb/GTSRB/Final_Test/Images/10708.ppm,4,Speed limit (70km/h),2,Speed limit (50km/h),0.6392
+data/gtsrb/GTSRB/Final_Test/Images/07949.ppm,42,End of no passing by vehicles over 3.5 t,35,Ahead only,0.6392
+data/gtsrb/GTSRB/Final_Test/Images/01628.ppm,21,Double curve,23,Slippery road,0.639
+data/gtsrb/GTSRB/Final_Test/Images/07957.ppm,8,Speed limit (120km/h),12,Priority road,0.6389
+data/gtsrb/GTSRB/Final_Test/Images/07867.ppm,4,Speed limit (70km/h),7,Speed limit (100km/h),0.6389
+data/gtsrb/GTSRB/Final_Test/Images/01557.ppm,28,Children crossing,25,Road work,0.6388
+data/gtsrb/GTSRB/Final_Test/Images/06920.ppm,24,Road narrows on the right,38,Keep right,0.6387
+data/gtsrb/GTSRB/Final_Test/Images/08278.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.6385
+data/gtsrb/GTSRB/Final_Test/Images/06616.ppm,42,End of no passing by vehicles over 3.5 t,6,End of speed limit (80km/h),0.6385
+data/gtsrb/GTSRB/Final_Test/Images/00858.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6384
+data/gtsrb/GTSRB/Final_Test/Images/09850.ppm,25,Road work,11,Right-of-way at the next intersection,0.6383
+data/gtsrb/GTSRB/Final_Test/Images/04601.ppm,4,Speed limit (70km/h),35,Ahead only,0.6382
+data/gtsrb/GTSRB/Final_Test/Images/00285.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6382
+data/gtsrb/GTSRB/Final_Test/Images/00014.ppm,4,Speed limit (70km/h),33,Turn right ahead,0.6381
+data/gtsrb/GTSRB/Final_Test/Images/04252.ppm,18,General caution,11,Right-of-way at the next intersection,0.638
+data/gtsrb/GTSRB/Final_Test/Images/00834.ppm,28,Children crossing,25,Road work,0.6378
+data/gtsrb/GTSRB/Final_Test/Images/08494.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6377
+data/gtsrb/GTSRB/Final_Test/Images/01665.ppm,25,Road work,11,Right-of-way at the next intersection,0.6377
+data/gtsrb/GTSRB/Final_Test/Images/10434.ppm,9,No passing,10,No passing for vehicles over 3.5 t,0.6377
+data/gtsrb/GTSRB/Final_Test/Images/03873.ppm,27,Pedestrians,18,General caution,0.6375
+data/gtsrb/GTSRB/Final_Test/Images/00198.ppm,18,General caution,23,Slippery road,0.6375
+data/gtsrb/GTSRB/Final_Test/Images/10365.ppm,4,Speed limit (70km/h),38,Keep right,0.6374
+data/gtsrb/GTSRB/Final_Test/Images/10059.ppm,22,Bumpy road,25,Road work,0.6374
+data/gtsrb/GTSRB/Final_Test/Images/00806.ppm,26,Traffic signals,25,Road work,0.6374
+data/gtsrb/GTSRB/Final_Test/Images/00620.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6373
+data/gtsrb/GTSRB/Final_Test/Images/03746.ppm,28,Children crossing,11,Right-of-way at the next intersection,0.6372
+data/gtsrb/GTSRB/Final_Test/Images/03222.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6372
+data/gtsrb/GTSRB/Final_Test/Images/09023.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6372
+data/gtsrb/GTSRB/Final_Test/Images/10477.ppm,18,General caution,25,Road work,0.6371
+data/gtsrb/GTSRB/Final_Test/Images/05233.ppm,27,Pedestrians,25,Road work,0.6371
+data/gtsrb/GTSRB/Final_Test/Images/12502.ppm,42,End of no passing by vehicles over 3.5 t,2,Speed limit (50km/h),0.637
+data/gtsrb/GTSRB/Final_Test/Images/07115.ppm,30,Beware of ice/snow,23,Slippery road,0.6369
+data/gtsrb/GTSRB/Final_Test/Images/04671.ppm,25,Road work,11,Right-of-way at the next intersection,0.6369
+data/gtsrb/GTSRB/Final_Test/Images/11495.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6369
+data/gtsrb/GTSRB/Final_Test/Images/08368.ppm,28,Children crossing,11,Right-of-way at the next intersection,0.6369
+data/gtsrb/GTSRB/Final_Test/Images/09194.ppm,10,No passing for vehicles over 3.5 t,9,No passing,0.6369
+data/gtsrb/GTSRB/Final_Test/Images/03822.ppm,15,No vehicles,4,Speed limit (70km/h),0.6368
+data/gtsrb/GTSRB/Final_Test/Images/03655.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6368
+data/gtsrb/GTSRB/Final_Test/Images/08890.ppm,32,End of all speed and passing limits,33,Turn right ahead,0.6368
+data/gtsrb/GTSRB/Final_Test/Images/06592.ppm,3,Speed limit (60km/h),1,Speed limit (30km/h),0.6368
+data/gtsrb/GTSRB/Final_Test/Images/06603.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6368
+data/gtsrb/GTSRB/Final_Test/Images/12211.ppm,28,Children crossing,11,Right-of-way at the next intersection,0.6367
+data/gtsrb/GTSRB/Final_Test/Images/04331.ppm,24,Road narrows on the right,26,Traffic signals,0.6366
+data/gtsrb/GTSRB/Final_Test/Images/09006.ppm,23,Slippery road,30,Beware of ice/snow,0.6366
+data/gtsrb/GTSRB/Final_Test/Images/04634.ppm,26,Traffic signals,25,Road work,0.6366
+data/gtsrb/GTSRB/Final_Test/Images/05619.ppm,3,Speed limit (60km/h),8,Speed limit (120km/h),0.6366
+data/gtsrb/GTSRB/Final_Test/Images/08849.ppm,18,General caution,11,Right-of-way at the next intersection,0.6365
+data/gtsrb/GTSRB/Final_Test/Images/07504.ppm,42,End of no passing by vehicles over 3.5 t,41,End of no passing,0.6364
+data/gtsrb/GTSRB/Final_Test/Images/10519.ppm,35,Ahead only,12,Priority road,0.6364
+data/gtsrb/GTSRB/Final_Test/Images/02332.ppm,42,End of no passing by vehicles over 3.5 t,35,Ahead only,0.6364
+data/gtsrb/GTSRB/Final_Test/Images/05991.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6364
+data/gtsrb/GTSRB/Final_Test/Images/01080.ppm,2,Speed limit (50km/h),8,Speed limit (120km/h),0.6363
+data/gtsrb/GTSRB/Final_Test/Images/03727.ppm,26,Traffic signals,25,Road work,0.6363
+data/gtsrb/GTSRB/Final_Test/Images/05347.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6363
+data/gtsrb/GTSRB/Final_Test/Images/07154.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6363
+data/gtsrb/GTSRB/Final_Test/Images/10904.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6363
+data/gtsrb/GTSRB/Final_Test/Images/06731.ppm,26,Traffic signals,25,Road work,0.6362
+data/gtsrb/GTSRB/Final_Test/Images/03523.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6362
+data/gtsrb/GTSRB/Final_Test/Images/08411.ppm,4,Speed limit (70km/h),33,Turn right ahead,0.6361
+data/gtsrb/GTSRB/Final_Test/Images/07276.ppm,10,No passing for vehicles over 3.5 t,25,Road work,0.6361
+data/gtsrb/GTSRB/Final_Test/Images/06496.ppm,23,Slippery road,29,Bicycles crossing,0.636
+data/gtsrb/GTSRB/Final_Test/Images/00374.ppm,26,Traffic signals,25,Road work,0.6359
+data/gtsrb/GTSRB/Final_Test/Images/03294.ppm,21,Double curve,23,Slippery road,0.6359
+data/gtsrb/GTSRB/Final_Test/Images/03739.ppm,18,General caution,22,Bumpy road,0.6359
+data/gtsrb/GTSRB/Final_Test/Images/10067.ppm,25,Road work,11,Right-of-way at the next intersection,0.6359
+data/gtsrb/GTSRB/Final_Test/Images/09267.ppm,21,Double curve,31,Wild animals crossing,0.6358
+data/gtsrb/GTSRB/Final_Test/Images/08624.ppm,30,Beware of ice/snow,38,Keep right,0.6358
+data/gtsrb/GTSRB/Final_Test/Images/09177.ppm,26,Traffic signals,11,Right-of-way at the next intersection,0.6357
+data/gtsrb/GTSRB/Final_Test/Images/01758.ppm,36,Go straight or right,33,Turn right ahead,0.6357
+data/gtsrb/GTSRB/Final_Test/Images/05742.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6357
+data/gtsrb/GTSRB/Final_Test/Images/11625.ppm,26,Traffic signals,25,Road work,0.6357
+data/gtsrb/GTSRB/Final_Test/Images/01307.ppm,19,Dangerous curve to the left,23,Slippery road,0.6356
+data/gtsrb/GTSRB/Final_Test/Images/00199.ppm,28,Children crossing,11,Right-of-way at the next intersection,0.6356
+data/gtsrb/GTSRB/Final_Test/Images/08859.ppm,24,Road narrows on the right,26,Traffic signals,0.6356
+data/gtsrb/GTSRB/Final_Test/Images/06334.ppm,26,Traffic signals,25,Road work,0.6356
+data/gtsrb/GTSRB/Final_Test/Images/06356.ppm,26,Traffic signals,25,Road work,0.6356
+data/gtsrb/GTSRB/Final_Test/Images/08702.ppm,26,Traffic signals,25,Road work,0.6355
+data/gtsrb/GTSRB/Final_Test/Images/02842.ppm,11,Right-of-way at the next intersection,25,Road work,0.6355
+data/gtsrb/GTSRB/Final_Test/Images/03410.ppm,28,Children crossing,25,Road work,0.6355
+data/gtsrb/GTSRB/Final_Test/Images/02428.ppm,5,Speed limit (80km/h),12,Priority road,0.6355
+data/gtsrb/GTSRB/Final_Test/Images/05316.ppm,11,Right-of-way at the next intersection,25,Road work,0.6355
+data/gtsrb/GTSRB/Final_Test/Images/05369.ppm,40,Roundabout mandatory,2,Speed limit (50km/h),0.6355
+data/gtsrb/GTSRB/Final_Test/Images/01560.ppm,42,End of no passing by vehicles over 3.5 t,35,Ahead only,0.6354
+data/gtsrb/GTSRB/Final_Test/Images/06828.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6354
+data/gtsrb/GTSRB/Final_Test/Images/00308.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6354
+data/gtsrb/GTSRB/Final_Test/Images/09243.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.6354
+data/gtsrb/GTSRB/Final_Test/Images/01310.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6354
+data/gtsrb/GTSRB/Final_Test/Images/05184.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6352
+data/gtsrb/GTSRB/Final_Test/Images/00452.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6352
+data/gtsrb/GTSRB/Final_Test/Images/10384.ppm,9,No passing,10,No passing for vehicles over 3.5 t,0.6352
+data/gtsrb/GTSRB/Final_Test/Images/05673.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6352
+data/gtsrb/GTSRB/Final_Test/Images/12153.ppm,8,Speed limit (120km/h),12,Priority road,0.6352
+data/gtsrb/GTSRB/Final_Test/Images/01939.ppm,5,Speed limit (80km/h),4,Speed limit (70km/h),0.6352
+data/gtsrb/GTSRB/Final_Test/Images/02907.ppm,17,No entry,9,No passing,0.6352
+data/gtsrb/GTSRB/Final_Test/Images/03077.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6351
+data/gtsrb/GTSRB/Final_Test/Images/06169.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6351
+data/gtsrb/GTSRB/Final_Test/Images/08821.ppm,42,End of no passing by vehicles over 3.5 t,6,End of speed limit (80km/h),0.6351
+data/gtsrb/GTSRB/Final_Test/Images/08531.ppm,4,Speed limit (70km/h),32,End of all speed and passing limits,0.635
+data/gtsrb/GTSRB/Final_Test/Images/08079.ppm,2,Speed limit (50km/h),8,Speed limit (120km/h),0.635
+data/gtsrb/GTSRB/Final_Test/Images/01830.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6349
+data/gtsrb/GTSRB/Final_Test/Images/11830.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6349
+data/gtsrb/GTSRB/Final_Test/Images/10173.ppm,26,Traffic signals,25,Road work,0.6349
+data/gtsrb/GTSRB/Final_Test/Images/11016.ppm,3,Speed limit (60km/h),25,Road work,0.6349
+data/gtsrb/GTSRB/Final_Test/Images/06278.ppm,25,Road work,11,Right-of-way at the next intersection,0.6348
+data/gtsrb/GTSRB/Final_Test/Images/10763.ppm,11,Right-of-way at the next intersection,20,Dangerous curve to the right,0.6348
+data/gtsrb/GTSRB/Final_Test/Images/10190.ppm,11,Right-of-way at the next intersection,18,General caution,0.6348
+data/gtsrb/GTSRB/Final_Test/Images/07693.ppm,30,Beware of ice/snow,25,Road work,0.6347
+data/gtsrb/GTSRB/Final_Test/Images/04658.ppm,37,Go straight or left,35,Ahead only,0.6347
+data/gtsrb/GTSRB/Final_Test/Images/06048.ppm,12,Priority road,2,Speed limit (50km/h),0.6346
+data/gtsrb/GTSRB/Final_Test/Images/03457.ppm,22,Bumpy road,25,Road work,0.6346
+data/gtsrb/GTSRB/Final_Test/Images/00427.ppm,20,Dangerous curve to the right,25,Road work,0.6346
+data/gtsrb/GTSRB/Final_Test/Images/12105.ppm,19,Dangerous curve to the left,23,Slippery road,0.6346
+data/gtsrb/GTSRB/Final_Test/Images/07142.ppm,26,Traffic signals,25,Road work,0.6346
+data/gtsrb/GTSRB/Final_Test/Images/11393.ppm,21,Double curve,23,Slippery road,0.6346
+data/gtsrb/GTSRB/Final_Test/Images/04298.ppm,28,Children crossing,25,Road work,0.6345
+data/gtsrb/GTSRB/Final_Test/Images/01597.ppm,26,Traffic signals,25,Road work,0.6345
+data/gtsrb/GTSRB/Final_Test/Images/05625.ppm,10,No passing for vehicles over 3.5 t,1,Speed limit (30km/h),0.6344
+data/gtsrb/GTSRB/Final_Test/Images/11132.ppm,25,Road work,11,Right-of-way at the next intersection,0.6344
+data/gtsrb/GTSRB/Final_Test/Images/10169.ppm,40,Roundabout mandatory,12,Priority road,0.6344
+data/gtsrb/GTSRB/Final_Test/Images/01475.ppm,18,General caution,11,Right-of-way at the next intersection,0.6343
+data/gtsrb/GTSRB/Final_Test/Images/02044.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6343
+data/gtsrb/GTSRB/Final_Test/Images/00325.ppm,35,Ahead only,33,Turn right ahead,0.6343
+data/gtsrb/GTSRB/Final_Test/Images/07917.ppm,22,Bumpy road,25,Road work,0.6343
+data/gtsrb/GTSRB/Final_Test/Images/02342.ppm,18,General caution,25,Road work,0.6343
+data/gtsrb/GTSRB/Final_Test/Images/07467.ppm,20,Dangerous curve to the right,25,Road work,0.6343
+data/gtsrb/GTSRB/Final_Test/Images/04597.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6343
+data/gtsrb/GTSRB/Final_Test/Images/04476.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.6343
+data/gtsrb/GTSRB/Final_Test/Images/09911.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6343
+data/gtsrb/GTSRB/Final_Test/Images/12104.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6343
+data/gtsrb/GTSRB/Final_Test/Images/09669.ppm,25,Road work,11,Right-of-way at the next intersection,0.6343
+data/gtsrb/GTSRB/Final_Test/Images/12608.ppm,18,General caution,25,Road work,0.6342
+data/gtsrb/GTSRB/Final_Test/Images/05397.ppm,35,Ahead only,40,Roundabout mandatory,0.6342
+data/gtsrb/GTSRB/Final_Test/Images/05786.ppm,42,End of no passing by vehicles over 3.5 t,35,Ahead only,0.6342
+data/gtsrb/GTSRB/Final_Test/Images/08076.ppm,24,Road narrows on the right,26,Traffic signals,0.6342
+data/gtsrb/GTSRB/Final_Test/Images/05476.ppm,11,Right-of-way at the next intersection,25,Road work,0.6342
+data/gtsrb/GTSRB/Final_Test/Images/04587.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6342
+data/gtsrb/GTSRB/Final_Test/Images/00049.ppm,8,Speed limit (120km/h),1,Speed limit (30km/h),0.6342
+data/gtsrb/GTSRB/Final_Test/Images/09200.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6342
+data/gtsrb/GTSRB/Final_Test/Images/02518.ppm,17,No entry,9,No passing,0.6342
+data/gtsrb/GTSRB/Final_Test/Images/01234.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6342
+data/gtsrb/GTSRB/Final_Test/Images/00335.ppm,6,End of speed limit (80km/h),4,Speed limit (70km/h),0.6342
+data/gtsrb/GTSRB/Final_Test/Images/02288.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6341
+data/gtsrb/GTSRB/Final_Test/Images/02193.ppm,11,Right-of-way at the next intersection,25,Road work,0.6341
+data/gtsrb/GTSRB/Final_Test/Images/04945.ppm,19,Dangerous curve to the left,23,Slippery road,0.6341
+data/gtsrb/GTSRB/Final_Test/Images/05807.ppm,25,Road work,11,Right-of-way at the next intersection,0.6341
+data/gtsrb/GTSRB/Final_Test/Images/10782.ppm,18,General caution,11,Right-of-way at the next intersection,0.634
+data/gtsrb/GTSRB/Final_Test/Images/04766.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.634
+data/gtsrb/GTSRB/Final_Test/Images/09782.ppm,4,Speed limit (70km/h),33,Turn right ahead,0.634
+data/gtsrb/GTSRB/Final_Test/Images/12253.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.634
+data/gtsrb/GTSRB/Final_Test/Images/00951.ppm,31,Wild animals crossing,11,Right-of-way at the next intersection,0.634
+data/gtsrb/GTSRB/Final_Test/Images/11361.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.6339
+data/gtsrb/GTSRB/Final_Test/Images/12616.ppm,18,General caution,11,Right-of-way at the next intersection,0.6339
+data/gtsrb/GTSRB/Final_Test/Images/00894.ppm,35,Ahead only,40,Roundabout mandatory,0.6339
+data/gtsrb/GTSRB/Final_Test/Images/07332.ppm,28,Children crossing,25,Road work,0.6339
+data/gtsrb/GTSRB/Final_Test/Images/10205.ppm,26,Traffic signals,25,Road work,0.6339
+data/gtsrb/GTSRB/Final_Test/Images/07444.ppm,25,Road work,11,Right-of-way at the next intersection,0.6339
+data/gtsrb/GTSRB/Final_Test/Images/01403.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6339
+data/gtsrb/GTSRB/Final_Test/Images/08972.ppm,20,Dangerous curve to the right,25,Road work,0.6339
+data/gtsrb/GTSRB/Final_Test/Images/03660.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.6339
+data/gtsrb/GTSRB/Final_Test/Images/10787.ppm,28,Children crossing,25,Road work,0.6339
+data/gtsrb/GTSRB/Final_Test/Images/00287.ppm,30,Beware of ice/snow,25,Road work,0.6339
+data/gtsrb/GTSRB/Final_Test/Images/11178.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.6338
+data/gtsrb/GTSRB/Final_Test/Images/00637.ppm,29,Bicycles crossing,22,Bumpy road,0.6338
+data/gtsrb/GTSRB/Final_Test/Images/09008.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.6338
+data/gtsrb/GTSRB/Final_Test/Images/06980.ppm,22,Bumpy road,20,Dangerous curve to the right,0.6338
+data/gtsrb/GTSRB/Final_Test/Images/11935.ppm,25,Road work,11,Right-of-way at the next intersection,0.6338
+data/gtsrb/GTSRB/Final_Test/Images/10844.ppm,18,General caution,30,Beware of ice/snow,0.6338
+data/gtsrb/GTSRB/Final_Test/Images/01782.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6338
+data/gtsrb/GTSRB/Final_Test/Images/11133.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.6338
+data/gtsrb/GTSRB/Final_Test/Images/05020.ppm,28,Children crossing,25,Road work,0.6338
+data/gtsrb/GTSRB/Final_Test/Images/00723.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6338
+data/gtsrb/GTSRB/Final_Test/Images/01802.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6338
+data/gtsrb/GTSRB/Final_Test/Images/09359.ppm,25,Road work,11,Right-of-way at the next intersection,0.6337
+data/gtsrb/GTSRB/Final_Test/Images/09363.ppm,1,Speed limit (30km/h),15,No vehicles,0.6337
+data/gtsrb/GTSRB/Final_Test/Images/11183.ppm,26,Traffic signals,25,Road work,0.6337
+data/gtsrb/GTSRB/Final_Test/Images/00760.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6337
+data/gtsrb/GTSRB/Final_Test/Images/08826.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6337
+data/gtsrb/GTSRB/Final_Test/Images/08632.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.6337
+data/gtsrb/GTSRB/Final_Test/Images/05582.ppm,11,Right-of-way at the next intersection,25,Road work,0.6337
+data/gtsrb/GTSRB/Final_Test/Images/07473.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6337
+data/gtsrb/GTSRB/Final_Test/Images/10968.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6337
+data/gtsrb/GTSRB/Final_Test/Images/10897.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6337
+data/gtsrb/GTSRB/Final_Test/Images/07119.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6337
+data/gtsrb/GTSRB/Final_Test/Images/07085.ppm,42,End of no passing by vehicles over 3.5 t,33,Turn right ahead,0.6337
+data/gtsrb/GTSRB/Final_Test/Images/12329.ppm,20,Dangerous curve to the right,22,Bumpy road,0.6337
+data/gtsrb/GTSRB/Final_Test/Images/12377.ppm,18,General caution,11,Right-of-way at the next intersection,0.6337
+data/gtsrb/GTSRB/Final_Test/Images/11677.ppm,14,Stop,2,Speed limit (50km/h),0.6336
+data/gtsrb/GTSRB/Final_Test/Images/11925.ppm,30,Beware of ice/snow,25,Road work,0.6336
+data/gtsrb/GTSRB/Final_Test/Images/05747.ppm,21,Double curve,31,Wild animals crossing,0.6336
+data/gtsrb/GTSRB/Final_Test/Images/05675.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6336
+data/gtsrb/GTSRB/Final_Test/Images/09877.ppm,26,Traffic signals,25,Road work,0.6336
+data/gtsrb/GTSRB/Final_Test/Images/02766.ppm,24,Road narrows on the right,18,General caution,0.6336
+data/gtsrb/GTSRB/Final_Test/Images/05551.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6336
+data/gtsrb/GTSRB/Final_Test/Images/07886.ppm,18,General caution,11,Right-of-way at the next intersection,0.6336
+data/gtsrb/GTSRB/Final_Test/Images/06309.ppm,11,Right-of-way at the next intersection,25,Road work,0.6336
+data/gtsrb/GTSRB/Final_Test/Images/06397.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6336
+data/gtsrb/GTSRB/Final_Test/Images/06184.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6336
+data/gtsrb/GTSRB/Final_Test/Images/01275.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6336
+data/gtsrb/GTSRB/Final_Test/Images/08100.ppm,28,Children crossing,25,Road work,0.6336
+data/gtsrb/GTSRB/Final_Test/Images/11366.ppm,27,Pedestrians,23,Slippery road,0.6336
+data/gtsrb/GTSRB/Final_Test/Images/04236.ppm,2,Speed limit (50km/h),1,Speed limit (30km/h),0.6336
+data/gtsrb/GTSRB/Final_Test/Images/01741.ppm,36,Go straight or right,33,Turn right ahead,0.6336
+data/gtsrb/GTSRB/Final_Test/Images/00079.ppm,25,Road work,11,Right-of-way at the next intersection,0.6336
+data/gtsrb/GTSRB/Final_Test/Images/12549.ppm,5,Speed limit (80km/h),8,Speed limit (120km/h),0.6336
+data/gtsrb/GTSRB/Final_Test/Images/11351.ppm,25,Road work,11,Right-of-way at the next intersection,0.6335
+data/gtsrb/GTSRB/Final_Test/Images/09536.ppm,20,Dangerous curve to the right,25,Road work,0.6335
+data/gtsrb/GTSRB/Final_Test/Images/02768.ppm,25,Road work,11,Right-of-way at the next intersection,0.6335
+data/gtsrb/GTSRB/Final_Test/Images/10256.ppm,17,No entry,9,No passing,0.6335
+data/gtsrb/GTSRB/Final_Test/Images/06189.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6335
+data/gtsrb/GTSRB/Final_Test/Images/08332.ppm,31,Wild animals crossing,11,Right-of-way at the next intersection,0.6335
+data/gtsrb/GTSRB/Final_Test/Images/04762.ppm,20,Dangerous curve to the right,25,Road work,0.6335
+data/gtsrb/GTSRB/Final_Test/Images/02065.ppm,18,General caution,11,Right-of-way at the next intersection,0.6335
+data/gtsrb/GTSRB/Final_Test/Images/07578.ppm,22,Bumpy road,30,Beware of ice/snow,0.6335
+data/gtsrb/GTSRB/Final_Test/Images/02528.ppm,25,Road work,11,Right-of-way at the next intersection,0.6335
+data/gtsrb/GTSRB/Final_Test/Images/03960.ppm,18,General caution,11,Right-of-way at the next intersection,0.6335
+data/gtsrb/GTSRB/Final_Test/Images/11017.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6334
+data/gtsrb/GTSRB/Final_Test/Images/01452.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6334
+data/gtsrb/GTSRB/Final_Test/Images/10237.ppm,10,No passing for vehicles over 3.5 t,12,Priority road,0.6334
+data/gtsrb/GTSRB/Final_Test/Images/03157.ppm,11,Right-of-way at the next intersection,18,General caution,0.6334
+data/gtsrb/GTSRB/Final_Test/Images/01252.ppm,8,Speed limit (120km/h),38,Keep right,0.6334
+data/gtsrb/GTSRB/Final_Test/Images/01976.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6334
+data/gtsrb/GTSRB/Final_Test/Images/00127.ppm,30,Beware of ice/snow,25,Road work,0.6334
+data/gtsrb/GTSRB/Final_Test/Images/04714.ppm,11,Right-of-way at the next intersection,25,Road work,0.6334
+data/gtsrb/GTSRB/Final_Test/Images/02327.ppm,2,Speed limit (50km/h),7,Speed limit (100km/h),0.6334
+data/gtsrb/GTSRB/Final_Test/Images/08549.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6334
+data/gtsrb/GTSRB/Final_Test/Images/09001.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6334
+data/gtsrb/GTSRB/Final_Test/Images/05491.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6334
+data/gtsrb/GTSRB/Final_Test/Images/07252.ppm,22,Bumpy road,30,Beware of ice/snow,0.6334
+data/gtsrb/GTSRB/Final_Test/Images/11741.ppm,34,Turn left ahead,13,Yield,0.6334
+data/gtsrb/GTSRB/Final_Test/Images/12285.ppm,36,Go straight or right,33,Turn right ahead,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/08655.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6333
+data/gtsrb/GTSRB/Final_Test/Images/04363.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6333
+data/gtsrb/GTSRB/Final_Test/Images/11518.ppm,37,Go straight or left,35,Ahead only,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/02380.ppm,26,Traffic signals,25,Road work,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/09835.ppm,21,Double curve,11,Right-of-way at the next intersection,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/10015.ppm,6,End of speed limit (80km/h),42,End of no passing by vehicles over 3.5 t,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/11115.ppm,37,Go straight or left,12,Priority road,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/07094.ppm,7,Speed limit (100km/h),10,No passing for vehicles over 3.5 t,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/09174.ppm,25,Road work,11,Right-of-way at the next intersection,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/01726.ppm,10,No passing for vehicles over 3.5 t,9,No passing,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/07715.ppm,20,Dangerous curve to the right,25,Road work,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/01025.ppm,30,Beware of ice/snow,25,Road work,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/10078.ppm,42,End of no passing by vehicles over 3.5 t,6,End of speed limit (80km/h),0.6333
+data/gtsrb/GTSRB/Final_Test/Images/11074.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/09539.ppm,3,Speed limit (60km/h),1,Speed limit (30km/h),0.6333
+data/gtsrb/GTSRB/Final_Test/Images/09182.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/00151.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/05149.ppm,18,General caution,11,Right-of-way at the next intersection,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/08284.ppm,18,General caution,25,Road work,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/09492.ppm,19,Dangerous curve to the left,23,Slippery road,0.6333
+data/gtsrb/GTSRB/Final_Test/Images/11451.ppm,30,Beware of ice/snow,25,Road work,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/10406.ppm,0,Speed limit (20km/h),5,Speed limit (80km/h),0.6332
+data/gtsrb/GTSRB/Final_Test/Images/07814.ppm,31,Wild animals crossing,21,Double curve,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/04990.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.6332
+data/gtsrb/GTSRB/Final_Test/Images/08427.ppm,15,No vehicles,35,Ahead only,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/04372.ppm,18,General caution,25,Road work,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/02300.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6332
+data/gtsrb/GTSRB/Final_Test/Images/04500.ppm,22,Bumpy road,25,Road work,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/01861.ppm,42,End of no passing by vehicles over 3.5 t,41,End of no passing,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/09668.ppm,22,Bumpy road,25,Road work,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/08166.ppm,25,Road work,11,Right-of-way at the next intersection,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/01183.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/05556.ppm,18,General caution,25,Road work,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/00622.ppm,1,Speed limit (30km/h),7,Speed limit (100km/h),0.6332
+data/gtsrb/GTSRB/Final_Test/Images/10499.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6332
+data/gtsrb/GTSRB/Final_Test/Images/10385.ppm,11,Right-of-way at the next intersection,25,Road work,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/06206.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/02432.ppm,35,Ahead only,11,Right-of-way at the next intersection,0.6332
+data/gtsrb/GTSRB/Final_Test/Images/09389.ppm,20,Dangerous curve to the right,25,Road work,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/00050.ppm,25,Road work,20,Dangerous curve to the right,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/04886.ppm,18,General caution,25,Road work,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/02361.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/09790.ppm,37,Go straight or left,12,Priority road,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/10564.ppm,39,Keep left,32,End of all speed and passing limits,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/06487.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/01704.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/12317.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/04479.ppm,21,Double curve,19,Dangerous curve to the left,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/10164.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/07128.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/07049.ppm,24,Road narrows on the right,26,Traffic signals,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/02993.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6331
+data/gtsrb/GTSRB/Final_Test/Images/06529.ppm,30,Beware of ice/snow,25,Road work,0.633
+data/gtsrb/GTSRB/Final_Test/Images/12264.ppm,18,General caution,25,Road work,0.633
+data/gtsrb/GTSRB/Final_Test/Images/06458.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.633
+data/gtsrb/GTSRB/Final_Test/Images/10400.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.633
+data/gtsrb/GTSRB/Final_Test/Images/12345.ppm,19,Dangerous curve to the left,23,Slippery road,0.633
+data/gtsrb/GTSRB/Final_Test/Images/07439.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.633
+data/gtsrb/GTSRB/Final_Test/Images/11893.ppm,7,Speed limit (100km/h),2,Speed limit (50km/h),0.633
+data/gtsrb/GTSRB/Final_Test/Images/08361.ppm,20,Dangerous curve to the right,25,Road work,0.633
+data/gtsrb/GTSRB/Final_Test/Images/08209.ppm,3,Speed limit (60km/h),4,Speed limit (70km/h),0.633
+data/gtsrb/GTSRB/Final_Test/Images/09542.ppm,24,Road narrows on the right,18,General caution,0.633
+data/gtsrb/GTSRB/Final_Test/Images/08830.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.633
+data/gtsrb/GTSRB/Final_Test/Images/09022.ppm,3,Speed limit (60km/h),12,Priority road,0.633
+data/gtsrb/GTSRB/Final_Test/Images/00339.ppm,22,Bumpy road,25,Road work,0.633
+data/gtsrb/GTSRB/Final_Test/Images/01582.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.633
+data/gtsrb/GTSRB/Final_Test/Images/10028.ppm,18,General caution,25,Road work,0.633
+data/gtsrb/GTSRB/Final_Test/Images/05381.ppm,20,Dangerous curve to the right,22,Bumpy road,0.633
+data/gtsrb/GTSRB/Final_Test/Images/02611.ppm,24,Road narrows on the right,26,Traffic signals,0.633
+data/gtsrb/GTSRB/Final_Test/Images/02650.ppm,37,Go straight or left,35,Ahead only,0.633
+data/gtsrb/GTSRB/Final_Test/Images/07421.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.633
+data/gtsrb/GTSRB/Final_Test/Images/06220.ppm,26,Traffic signals,28,Children crossing,0.633
+data/gtsrb/GTSRB/Final_Test/Images/03896.ppm,22,Bumpy road,25,Road work,0.633
+data/gtsrb/GTSRB/Final_Test/Images/03686.ppm,31,Wild animals crossing,25,Road work,0.633
+data/gtsrb/GTSRB/Final_Test/Images/05772.ppm,36,Go straight or right,35,Ahead only,0.633
+data/gtsrb/GTSRB/Final_Test/Images/07650.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.633
+data/gtsrb/GTSRB/Final_Test/Images/00660.ppm,5,Speed limit (80km/h),12,Priority road,0.633
+data/gtsrb/GTSRB/Final_Test/Images/02667.ppm,3,Speed limit (60km/h),1,Speed limit (30km/h),0.633
+data/gtsrb/GTSRB/Final_Test/Images/02738.ppm,28,Children crossing,11,Right-of-way at the next intersection,0.633
+data/gtsrb/GTSRB/Final_Test/Images/00587.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.633
+data/gtsrb/GTSRB/Final_Test/Images/11449.ppm,11,Right-of-way at the next intersection,25,Road work,0.633
+data/gtsrb/GTSRB/Final_Test/Images/02378.ppm,25,Road work,11,Right-of-way at the next intersection,0.633
+data/gtsrb/GTSRB/Final_Test/Images/08696.ppm,15,No vehicles,9,No passing,0.633
+data/gtsrb/GTSRB/Final_Test/Images/02211.ppm,27,Pedestrians,26,Traffic signals,0.633
+data/gtsrb/GTSRB/Final_Test/Images/04449.ppm,3,Speed limit (60km/h),1,Speed limit (30km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/09528.ppm,27,Pedestrians,18,General caution,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/00145.ppm,25,Road work,11,Right-of-way at the next intersection,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/04562.ppm,27,Pedestrians,23,Slippery road,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/11431.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/02394.ppm,7,Speed limit (100km/h),1,Speed limit (30km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/09383.ppm,18,General caution,26,Traffic signals,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/02864.ppm,30,Beware of ice/snow,31,Wild animals crossing,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/07414.ppm,28,Children crossing,25,Road work,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/11691.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/12371.ppm,28,Children crossing,25,Road work,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/01917.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/10146.ppm,15,No vehicles,1,Speed limit (30km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/10187.ppm,19,Dangerous curve to the left,23,Slippery road,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/04011.ppm,30,Beware of ice/snow,23,Slippery road,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/01865.ppm,21,Double curve,31,Wild animals crossing,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/04820.ppm,11,Right-of-way at the next intersection,25,Road work,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/09628.ppm,18,General caution,25,Road work,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/04378.ppm,35,Ahead only,40,Roundabout mandatory,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/00794.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/00368.ppm,19,Dangerous curve to the left,21,Double curve,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/00928.ppm,3,Speed limit (60km/h),4,Speed limit (70km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/04953.ppm,30,Beware of ice/snow,25,Road work,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/04967.ppm,7,Speed limit (100km/h),1,Speed limit (30km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/05265.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/00305.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/00885.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/00861.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/12467.ppm,18,General caution,25,Road work,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/10624.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/06261.ppm,41,End of no passing,2,Speed limit (50km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/10572.ppm,22,Bumpy road,25,Road work,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/06544.ppm,41,End of no passing,5,Speed limit (80km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/03363.ppm,29,Bicycles crossing,22,Bumpy road,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/00513.ppm,22,Bumpy road,25,Road work,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/02771.ppm,29,Bicycles crossing,30,Beware of ice/snow,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/02655.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/06116.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/03567.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/01709.ppm,30,Beware of ice/snow,25,Road work,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/00478.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/05878.ppm,18,General caution,25,Road work,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/07727.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/11851.ppm,27,Pedestrians,18,General caution,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/05255.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6329
+data/gtsrb/GTSRB/Final_Test/Images/10119.ppm,20,Dangerous curve to the right,25,Road work,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/01431.ppm,27,Pedestrians,25,Road work,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/04047.ppm,17,No entry,9,No passing,0.6329
+data/gtsrb/GTSRB/Final_Test/Images/12533.ppm,14,Stop,10,No passing for vehicles over 3.5 t,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/00033.ppm,23,Slippery road,30,Beware of ice/snow,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/04625.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/11089.ppm,18,General caution,25,Road work,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/08499.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/08740.ppm,27,Pedestrians,25,Road work,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/08627.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/04635.ppm,20,Dangerous curve to the right,25,Road work,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/00131.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/11326.ppm,29,Bicycles crossing,25,Road work,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/04560.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/00763.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/11976.ppm,22,Bumpy road,25,Road work,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/12006.ppm,22,Bumpy road,25,Road work,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/08210.ppm,19,Dangerous curve to the left,23,Slippery road,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/08354.ppm,2,Speed limit (50km/h),1,Speed limit (30km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/08415.ppm,9,No passing,10,No passing for vehicles over 3.5 t,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/02446.ppm,26,Traffic signals,25,Road work,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/04731.ppm,21,Double curve,31,Wild animals crossing,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/11953.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/10826.ppm,7,Speed limit (100km/h),4,Speed limit (70km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/01065.ppm,7,Speed limit (100km/h),1,Speed limit (30km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/04060.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/10900.ppm,4,Speed limit (70km/h),1,Speed limit (30km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/05515.ppm,19,Dangerous curve to the left,23,Slippery road,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/07541.ppm,18,General caution,23,Slippery road,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/07674.ppm,17,No entry,9,No passing,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/05870.ppm,28,Children crossing,25,Road work,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/05781.ppm,18,General caution,30,Beware of ice/snow,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/03791.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/07526.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/10797.ppm,35,Ahead only,15,No vehicles,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/07035.ppm,18,General caution,11,Right-of-way at the next intersection,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/02854.ppm,18,General caution,11,Right-of-way at the next intersection,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/02817.ppm,19,Dangerous curve to the left,11,Right-of-way at the next intersection,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/02949.ppm,17,No entry,9,No passing,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/07096.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/07081.ppm,30,Beware of ice/snow,31,Wild animals crossing,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/11837.ppm,18,General caution,25,Road work,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/03246.ppm,20,Dangerous curve to the right,25,Road work,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/11809.ppm,18,General caution,25,Road work,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/06264.ppm,21,Double curve,31,Wild animals crossing,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/11643.ppm,18,General caution,25,Road work,0.6328
+data/gtsrb/GTSRB/Final_Test/Images/12260.ppm,2,Speed limit (50km/h),1,Speed limit (30km/h),0.6328
+data/gtsrb/GTSRB/Final_Test/Images/00275.ppm,18,General caution,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/09073.ppm,18,General caution,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/12409.ppm,20,Dangerous curve to the right,11,Right-of-way at the next intersection,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/02025.ppm,4,Speed limit (70km/h),7,Speed limit (100km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/01966.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/12174.ppm,4,Speed limit (70km/h),5,Speed limit (80km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/02330.ppm,28,Children crossing,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/06391.ppm,25,Road work,11,Right-of-way at the next intersection,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/11746.ppm,30,Beware of ice/snow,20,Dangerous curve to the right,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/06739.ppm,25,Road work,11,Right-of-way at the next intersection,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/06643.ppm,11,Right-of-way at the next intersection,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/02069.ppm,18,General caution,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/00132.ppm,14,Stop,38,Keep right,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/05404.ppm,20,Dangerous curve to the right,11,Right-of-way at the next intersection,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/12089.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/12056.ppm,3,Speed limit (60km/h),1,Speed limit (30km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/05227.ppm,11,Right-of-way at the next intersection,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/11549.ppm,11,Right-of-way at the next intersection,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/03776.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/09457.ppm,28,Children crossing,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/08918.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/01821.ppm,28,Children crossing,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/00715.ppm,6,End of speed limit (80km/h),1,Speed limit (30km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/04639.ppm,30,Beware of ice/snow,26,Traffic signals,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/09659.ppm,22,Bumpy road,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/09638.ppm,3,Speed limit (60km/h),1,Speed limit (30km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/06373.ppm,11,Right-of-way at the next intersection,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/07072.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/08424.ppm,37,Go straight or left,35,Ahead only,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/10297.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/10363.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/06946.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/10367.ppm,27,Pedestrians,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/04849.ppm,29,Bicycles crossing,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/02360.ppm,30,Beware of ice/snow,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/04903.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/04889.ppm,19,Dangerous curve to the left,23,Slippery road,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/05026.ppm,18,General caution,11,Right-of-way at the next intersection,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/08282.ppm,28,Children crossing,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/10735.ppm,42,End of no passing by vehicles over 3.5 t,6,End of speed limit (80km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/04727.ppm,18,General caution,26,Traffic signals,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/02599.ppm,30,Beware of ice/snow,31,Wild animals crossing,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/04309.ppm,7,Speed limit (100km/h),2,Speed limit (50km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/09822.ppm,26,Traffic signals,11,Right-of-way at the next intersection,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/07130.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/10786.ppm,14,Stop,2,Speed limit (50km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/02600.ppm,30,Beware of ice/snow,25,Road work,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/03561.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/05372.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/08055.ppm,18,General caution,26,Traffic signals,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/07811.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/02581.ppm,14,Stop,1,Speed limit (30km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/11941.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/12474.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/04605.ppm,0,Speed limit (20km/h),8,Speed limit (120km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/05915.ppm,18,General caution,23,Slippery road,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/05537.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/01763.ppm,41,End of no passing,3,Speed limit (60km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/00600.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/04072.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/11907.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6327
+data/gtsrb/GTSRB/Final_Test/Images/08047.ppm,24,Road narrows on the right,11,Right-of-way at the next intersection,0.6327
+data/gtsrb/GTSRB/Final_Test/Images/01983.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/08817.ppm,26,Traffic signals,18,General caution,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/00235.ppm,19,Dangerous curve to the left,23,Slippery road,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/12519.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/12252.ppm,30,Beware of ice/snow,23,Slippery road,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/12522.ppm,18,General caution,26,Traffic signals,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/02310.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/04726.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/04721.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/08449.ppm,24,Road narrows on the right,18,General caution,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/08658.ppm,2,Speed limit (50km/h),1,Speed limit (30km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/06633.ppm,19,Dangerous curve to the left,23,Slippery road,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/04543.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/00332.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/11222.ppm,7,Speed limit (100km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/05337.ppm,22,Bumpy road,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/02372.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/10360.ppm,14,Stop,2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/11124.ppm,22,Bumpy road,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/01259.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/11112.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/02931.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/04335.ppm,41,End of no passing,9,No passing,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/06337.ppm,21,Double curve,31,Wild animals crossing,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/11680.ppm,24,Road narrows on the right,26,Traffic signals,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/03220.ppm,24,Road narrows on the right,26,Traffic signals,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/11507.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/05180.ppm,18,General caution,23,Slippery road,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/01241.ppm,22,Bumpy road,20,Dangerous curve to the right,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/05967.ppm,19,Dangerous curve to the left,21,Double curve,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/12192.ppm,23,Slippery road,20,Dangerous curve to the right,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/06914.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/06855.ppm,1,Speed limit (30km/h),15,No vehicles,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/10538.ppm,15,No vehicles,2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/03389.ppm,5,Speed limit (80km/h),4,Speed limit (70km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/03358.ppm,22,Bumpy road,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/01824.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/01577.ppm,28,Children crossing,11,Right-of-way at the next intersection,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/04803.ppm,4,Speed limit (70km/h),9,No passing,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/01585.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/01612.ppm,42,End of no passing by vehicles over 3.5 t,6,End of speed limit (80km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/02223.ppm,18,General caution,11,Right-of-way at the next intersection,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/07400.ppm,30,Beware of ice/snow,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/07153.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/03591.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/10019.ppm,11,Right-of-way at the next intersection,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/04125.ppm,21,Double curve,31,Wild animals crossing,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/10781.ppm,22,Bumpy road,31,Wild animals crossing,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/04055.ppm,22,Bumpy road,30,Beware of ice/snow,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/07911.ppm,18,General caution,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/08009.ppm,21,Double curve,31,Wild animals crossing,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/05189.ppm,20,Dangerous curve to the right,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/03063.ppm,28,Children crossing,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/03008.ppm,21,Double curve,31,Wild animals crossing,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/02815.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/01214.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/05033.ppm,18,General caution,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/07101.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/11971.ppm,22,Bumpy road,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/06096.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/06054.ppm,11,Right-of-way at the next intersection,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/02645.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/03831.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/01345.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/03605.ppm,37,Go straight or left,35,Ahead only,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/10149.ppm,17,No entry,9,No passing,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/03836.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/05844.ppm,18,General caution,28,Children crossing,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/11911.ppm,9,No passing,10,No passing for vehicles over 3.5 t,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/05895.ppm,27,Pedestrians,23,Slippery road,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/07448.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/09308.ppm,11,Right-of-way at the next intersection,30,Beware of ice/snow,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/12585.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/09127.ppm,28,Children crossing,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/09095.ppm,24,Road narrows on the right,26,Traffic signals,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/09132.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/09136.ppm,24,Road narrows on the right,26,Traffic signals,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/02086.ppm,28,Children crossing,25,Road work,0.6326
+data/gtsrb/GTSRB/Final_Test/Images/02188.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6326
+data/gtsrb/GTSRB/Final_Test/Images/02191.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/02170.ppm,18,General caution,25,Road work,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/02116.ppm,26,Traffic signals,18,General caution,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/00403.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/04586.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/04588.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/01573.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/12627.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/08991.ppm,19,Dangerous curve to the left,23,Slippery road,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/11438.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/12382.ppm,11,Right-of-way at the next intersection,30,Beware of ice/snow,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/10780.ppm,18,General caution,25,Road work,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/07470.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/12027.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/01101.ppm,20,Dangerous curve to the right,25,Road work,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/12022.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/01390.ppm,8,Speed limit (120km/h),10,No passing for vehicles over 3.5 t,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/02527.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/02520.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/01118.ppm,3,Speed limit (60km/h),1,Speed limit (30km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/07851.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/12016.ppm,24,Road narrows on the right,26,Traffic signals,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/03834.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/11964.ppm,7,Speed limit (100km/h),1,Speed limit (30km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/07551.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/07491.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/02538.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/10135.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/00579.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/10188.ppm,24,Road narrows on the right,26,Traffic signals,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/07597.ppm,31,Wild animals crossing,20,Dangerous curve to the right,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/10850.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/01885.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/04428.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/04446.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/05113.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/02897.ppm,10,No passing for vehicles over 3.5 t,7,Speed limit (100km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/02887.ppm,4,Speed limit (70km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/01230.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/06253.ppm,4,Speed limit (70km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/06005.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/01892.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/02434.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/10677.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/11153.ppm,10,No passing for vehicles over 3.5 t,9,No passing,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/01270.ppm,2,Speed limit (50km/h),1,Speed limit (30km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/02348.ppm,4,Speed limit (70km/h),1,Speed limit (30km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/00982.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/04260.ppm,11,Right-of-way at the next intersection,25,Road work,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/05135.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/11980.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/10045.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/09769.ppm,30,Beware of ice/snow,31,Wild animals crossing,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/09834.ppm,19,Dangerous curve to the left,23,Slippery road,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/08243.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/09899.ppm,24,Road narrows on the right,26,Traffic signals,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/03562.ppm,5,Speed limit (80km/h),4,Speed limit (70km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/03499.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/03732.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/05373.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/04088.ppm,28,Children crossing,23,Slippery road,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/07157.ppm,8,Speed limit (120km/h),12,Priority road,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/03021.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/03074.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/06874.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/06901.ppm,22,Bumpy road,30,Beware of ice/snow,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/02227.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/04760.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/01819.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/08611.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/06805.ppm,22,Bumpy road,11,Right-of-way at the next intersection,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/06846.ppm,28,Children crossing,25,Road work,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/06613.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/12246.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/00379.ppm,18,General caution,11,Right-of-way at the next intersection,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/06653.ppm,18,General caution,25,Road work,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/06803.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/10505.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/06150.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/10489.ppm,30,Beware of ice/snow,22,Bumpy road,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/04389.ppm,4,Speed limit (70km/h),1,Speed limit (30km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/03260.ppm,10,No passing for vehicles over 3.5 t,5,Speed limit (80km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/03004.ppm,11,Right-of-way at the next intersection,25,Road work,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/11702.ppm,24,Road narrows on the right,18,General caution,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/00797.ppm,15,No vehicles,4,Speed limit (70km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/04795.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.6325
+data/gtsrb/GTSRB/Final_Test/Images/11291.ppm,18,General caution,25,Road work,0.6325
+data/gtsrb/GTSRB/Final_Test/Images/09413.ppm,18,General caution,26,Traffic signals,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/05861.ppm,9,No passing,10,No passing for vehicles over 3.5 t,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/11917.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/11906.ppm,14,Stop,4,Speed limit (70km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/07725.ppm,18,General caution,23,Slippery road,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/07719.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/07671.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/05627.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/01466.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/05262.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/05263.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/01106.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/12051.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/07861.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/02748.ppm,27,Pedestrians,23,Slippery road,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/02737.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/01411.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/00606.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03792.ppm,11,Right-of-way at the next intersection,30,Beware of ice/snow,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/10818.ppm,11,Right-of-way at the next intersection,30,Beware of ice/snow,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03595.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/04069.ppm,30,Beware of ice/snow,11,Right-of-way at the next intersection,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/10621.ppm,14,Stop,4,Speed limit (70km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/09147.ppm,24,Road narrows on the right,26,Traffic signals,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/00113.ppm,10,No passing for vehicles over 3.5 t,7,Speed limit (100km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/11373.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/04525.ppm,30,Beware of ice/snow,25,Road work,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/01743.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/09454.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/09366.ppm,8,Speed limit (120km/h),1,Speed limit (30km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/09394.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/09324.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/08133.ppm,27,Pedestrians,26,Traffic signals,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/11467.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/11487.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/00878.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/00919.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/09670.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03633.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/07288.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/07169.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/11528.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/01231.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/10750.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/10698.ppm,41,End of no passing,9,No passing,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/02460.ppm,11,Right-of-way at the next intersection,25,Road work,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/08341.ppm,6,End of speed limit (80km/h),1,Speed limit (30km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/11141.ppm,4,Speed limit (70km/h),8,Speed limit (120km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/10318.ppm,18,General caution,26,Traffic signals,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/00495.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/00537.ppm,6,End of speed limit (80km/h),4,Speed limit (70km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/05068.ppm,19,Dangerous curve to the left,21,Double curve,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/06192.ppm,21,Double curve,26,Traffic signals,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/07202.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/07247.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/02836.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/02810.ppm,19,Dangerous curve to the left,23,Slippery road,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/04267.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03502.ppm,8,Speed limit (120km/h),10,No passing for vehicles over 3.5 t,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/10278.ppm,4,Speed limit (70km/h),8,Speed limit (120km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/05225.ppm,6,End of speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03027.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/05468.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/09989.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/10050.ppm,4,Speed limit (70km/h),1,Speed limit (30km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/08141.ppm,7,Speed limit (100km/h),1,Speed limit (30km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/09931.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03175.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/07087.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03120.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03147.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/04411.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/09545.ppm,6,End of speed limit (80km/h),4,Speed limit (70km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/04192.ppm,11,Right-of-way at the next intersection,25,Road work,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/04715.ppm,16,Vehicles over 3.5 t prohibited,5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/01660.ppm,7,Speed limit (100km/h),1,Speed limit (30km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/04204.ppm,3,Speed limit (60km/h),4,Speed limit (70km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/04376.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03086.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/04754.ppm,19,Dangerous curve to the left,31,Wild animals crossing,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/08652.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03107.ppm,22,Bumpy road,31,Wild animals crossing,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/00924.ppm,19,Dangerous curve to the left,23,Slippery road,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/09602.ppm,2,Speed limit (50km/h),1,Speed limit (30km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/06286.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/06161.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/06632.ppm,24,Road narrows on the right,26,Traffic signals,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/06627.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/06177.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03455.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/11800.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/06122.ppm,26,Traffic signals,24,Road narrows on the right,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03444.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/06421.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/06793.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/06428.ppm,7,Speed limit (100km/h),1,Speed limit (30km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/03296.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/04535.ppm,18,General caution,26,Traffic signals,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/04561.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/08895.ppm,24,Road narrows on the right,26,Traffic signals,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/00380.ppm,19,Dangerous curve to the left,21,Double curve,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/00110.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/12306.ppm,9,No passing,10,No passing for vehicles over 3.5 t,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/00039.ppm,8,Speed limit (120km/h),12,Priority road,0.6324
+data/gtsrb/GTSRB/Final_Test/Images/02031.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.6324
+data/gtsrb/GTSRB/Final_Test/Images/12364.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/12294.ppm,22,Bumpy road,31,Wild animals crossing,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/12413.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/02022.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/00076.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11472.ppm,1,Speed limit (30km/h),3,Speed limit (60km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11442.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/04286.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/08770.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/09661.ppm,30,Beware of ice/snow,25,Road work,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/08978.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/08993.ppm,18,General caution,25,Road work,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/08986.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/08316.ppm,1,Speed limit (30km/h),8,Speed limit (120km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/00943.ppm,0,Speed limit (20km/h),4,Speed limit (70km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/08406.ppm,5,Speed limit (80km/h),8,Speed limit (120km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/01084.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/10136.ppm,7,Speed limit (100km/h),10,No passing for vehicles over 3.5 t,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/07774.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/01077.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/08267.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/08405.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/12034.ppm,38,Keep right,7,Speed limit (100km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/01168.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/01177.ppm,18,General caution,26,Traffic signals,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/02496.ppm,3,Speed limit (60km/h),1,Speed limit (30km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/08051.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/09944.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/09940.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/10480.ppm,18,General caution,31,Wild animals crossing,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/02637.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11970.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/07301.ppm,3,Speed limit (60km/h),1,Speed limit (30km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/07317.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/07306.ppm,18,General caution,26,Traffic signals,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/10280.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/01272.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/07188.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/06957.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/10408.ppm,5,Speed limit (80km/h),8,Speed limit (120km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/07097.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/02845.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/02869.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/03056.ppm,19,Dangerous curve to the left,21,Double curve,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/10308.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/07936.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/07045.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/06853.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/07741.ppm,20,Dangerous curve to the right,22,Bumpy road,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/10261.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/07553.ppm,27,Pedestrians,23,Slippery road,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/07731.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/07712.ppm,0,Speed limit (20km/h),4,Speed limit (70km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/04575.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/04142.ppm,18,General caution,30,Beware of ice/snow,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/09203.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/09076.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/02113.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/08974.ppm,30,Beware of ice/snow,28,Children crossing,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/09429.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/01909.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11593.ppm,18,General caution,26,Traffic signals,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11637.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/05490.ppm,40,Roundabout mandatory,1,Speed limit (30km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/05224.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/04504.ppm,0,Speed limit (20km/h),8,Speed limit (120km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/01558.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/04461.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/04509.ppm,30,Beware of ice/snow,22,Bumpy road,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/04935.ppm,5,Speed limit (80km/h),8,Speed limit (120km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/04833.ppm,30,Beware of ice/snow,22,Bumpy road,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/04646.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/04883.ppm,18,General caution,26,Traffic signals,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11410.ppm,30,Beware of ice/snow,25,Road work,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11424.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11403.ppm,18,General caution,26,Traffic signals,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/02318.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/08963.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/00758.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/00727.ppm,11,Right-of-way at the next intersection,30,Beware of ice/snow,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/09526.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/02335.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/02464.ppm,9,No passing,10,No passing for vehicles over 3.5 t,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/02402.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/02171.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/09216.ppm,24,Road narrows on the right,26,Traffic signals,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/01372.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/05574.ppm,18,General caution,23,Slippery road,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11070.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11069.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/05379.ppm,24,Road narrows on the right,18,General caution,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/01774.ppm,4,Speed limit (70km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/01787.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/10788.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/10816.ppm,5,Speed limit (80km/h),4,Speed limit (70km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/03266.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/01457.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/05651.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/05704.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/03431.ppm,4,Speed limit (70km/h),1,Speed limit (30km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/03299.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/05542.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/05572.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11051.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11065.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11039.ppm,11,Right-of-way at the next intersection,26,Traffic signals,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/10965.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/06195.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/05843.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/11779.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/06372.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/03184.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/03089.ppm,10,No passing for vehicles over 3.5 t,5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/06095.ppm,5,Speed limit (80km/h),8,Speed limit (120km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/05788.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/06093.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/03217.ppm,24,Road narrows on the right,26,Traffic signals,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/10628.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/10641.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/10670.ppm,28,Children crossing,11,Right-of-way at the next intersection,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/06483.ppm,11,Right-of-way at the next intersection,28,Children crossing,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/06658.ppm,30,Beware of ice/snow,25,Road work,0.6323
+data/gtsrb/GTSRB/Final_Test/Images/06737.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/05959.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/06936.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6323
+data/gtsrb/GTSRB/Final_Test/Images/12614.ppm,0,Speed limit (20km/h),4,Speed limit (70km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/12479.ppm,3,Speed limit (60km/h),7,Speed limit (100km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/12181.ppm,18,General caution,26,Traffic signals,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/00196.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/08493.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11471.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/08528.ppm,5,Speed limit (80km/h),4,Speed limit (70km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/09745.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/03923.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/05344.ppm,4,Speed limit (70km/h),1,Speed limit (30km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/00770.ppm,10,No passing for vehicles over 3.5 t,7,Speed limit (100km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/02235.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/03837.ppm,6,End of speed limit (80km/h),4,Speed limit (70km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/04124.ppm,1,Speed limit (30km/h),3,Speed limit (60km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/02323.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/02157.ppm,27,Pedestrians,23,Slippery road,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/10725.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11790.ppm,0,Speed limit (20km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/03036.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11805.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/06519.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/10533.ppm,11,Right-of-way at the next intersection,26,Traffic signals,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/02965.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/03047.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11791.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11517.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/10858.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/07159.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/01316.ppm,5,Speed limit (80km/h),8,Speed limit (120km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/01276.ppm,18,General caution,26,Traffic signals,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/03051.ppm,1,Speed limit (30km/h),15,No vehicles,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/07073.ppm,27,Pedestrians,23,Slippery road,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/02736.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/08641.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/08552.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/09774.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/08173.ppm,11,Right-of-way at the next intersection,30,Beware of ice/snow,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/08313.ppm,5,Speed limit (80km/h),8,Speed limit (120km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/08375.ppm,20,Dangerous curve to the right,22,Bumpy road,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/00819.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/04357.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/09730.ppm,5,Speed limit (80km/h),10,No passing for vehicles over 3.5 t,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/08436.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/07323.ppm,5,Speed limit (80km/h),4,Speed limit (70km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/02844.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11924.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11947.ppm,20,Dangerous curve to the right,22,Bumpy road,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11849.ppm,5,Speed limit (80km/h),8,Speed limit (120km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/12037.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/08115.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/02529.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/12015.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/09956.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/02679.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/07905.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/07745.ppm,18,General caution,26,Traffic signals,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/00696.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/10209.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/07574.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/07468.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/07278.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/10305.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/02741.ppm,2,Speed limit (50km/h),1,Speed limit (30km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/09929.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/02307.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/08907.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11508.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11202.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/00347.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/04559.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11289.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/04893.ppm,24,Road narrows on the right,18,General caution,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/03351.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11052.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/01750.ppm,26,Traffic signals,18,General caution,0.6322
+data/gtsrb/GTSRB/Final_Test/Images/01506.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/11559.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6322
+data/gtsrb/GTSRB/Final_Test/Images/08293.ppm,4,Speed limit (70km/h),12,Priority road,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/09010.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/00992.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/08516.ppm,11,Right-of-way at the next intersection,18,General caution,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/08445.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/08788.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/04163.ppm,11,Right-of-way at the next intersection,26,Traffic signals,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/04400.ppm,21,Double curve,31,Wild animals crossing,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/04377.ppm,1,Speed limit (30km/h),3,Speed limit (60km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/08128.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/08198.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/00810.ppm,26,Traffic signals,18,General caution,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/08749.ppm,18,General caution,26,Traffic signals,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/09547.ppm,27,Pedestrians,26,Traffic signals,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/00270.ppm,18,General caution,26,Traffic signals,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/12244.ppm,2,Speed limit (50km/h),1,Speed limit (30km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/12158.ppm,25,Road work,18,General caution,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/01988.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/12481.ppm,5,Speed limit (80km/h),8,Speed limit (120km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/06878.ppm,18,General caution,26,Traffic signals,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/07292.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/01277.ppm,14,Stop,1,Speed limit (30km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/07291.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/07773.ppm,11,Right-of-way at the next intersection,18,General caution,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/01209.ppm,11,Right-of-way at the next intersection,30,Beware of ice/snow,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/08540.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/00809.ppm,0,Speed limit (20km/h),4,Speed limit (70km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/03025.ppm,30,Beware of ice/snow,22,Bumpy road,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/06849.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/01497.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/00331.ppm,18,General caution,26,Traffic signals,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/01454.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/11804.ppm,0,Speed limit (20km/h),8,Speed limit (120km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/06185.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/06106.ppm,5,Speed limit (80km/h),8,Speed limit (120km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/03552.ppm,19,Dangerous curve to the left,21,Double curve,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/10878.ppm,27,Pedestrians,29,Bicycles crossing,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/04958.ppm,25,Road work,18,General caution,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/04985.ppm,30,Beware of ice/snow,22,Bumpy road,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/05000.ppm,26,Traffic signals,18,General caution,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/04079.ppm,18,General caution,26,Traffic signals,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/01512.ppm,18,General caution,26,Traffic signals,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/04497.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/04840.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/04812.ppm,5,Speed limit (80km/h),4,Speed limit (70km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/09164.ppm,37,Go straight or left,35,Ahead only,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/09254.ppm,18,General caution,26,Traffic signals,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/02045.ppm,0,Speed limit (20km/h),4,Speed limit (70km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/08947.ppm,5,Speed limit (80km/h),8,Speed limit (120km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/09013.ppm,1,Speed limit (30km/h),3,Speed limit (60km/h),0.6321
+data/gtsrb/GTSRB/Final_Test/Images/01856.ppm,24,Road narrows on the right,18,General caution,0.6321
+data/gtsrb/GTSRB/Final_Test/Images/02167.ppm,16,Vehicles over 3.5 t prohibited,9,No passing,0.632
+data/gtsrb/GTSRB/Final_Test/Images/02112.ppm,18,General caution,26,Traffic signals,0.632
+data/gtsrb/GTSRB/Final_Test/Images/00118.ppm,1,Speed limit (30km/h),15,No vehicles,0.632
+data/gtsrb/GTSRB/Final_Test/Images/09139.ppm,3,Speed limit (60km/h),9,No passing,0.632
+data/gtsrb/GTSRB/Final_Test/Images/00336.ppm,7,Speed limit (100km/h),8,Speed limit (120km/h),0.632
+data/gtsrb/GTSRB/Final_Test/Images/01510.ppm,5,Speed limit (80km/h),3,Speed limit (60km/h),0.632
+data/gtsrb/GTSRB/Final_Test/Images/04105.ppm,41,End of no passing,9,No passing,0.632
+data/gtsrb/GTSRB/Final_Test/Images/03593.ppm,41,End of no passing,9,No passing,0.632
+data/gtsrb/GTSRB/Final_Test/Images/05392.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.632
+data/gtsrb/GTSRB/Final_Test/Images/10704.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.632
+data/gtsrb/GTSRB/Final_Test/Images/00461.ppm,25,Road work,26,Traffic signals,0.632
+data/gtsrb/GTSRB/Final_Test/Images/06308.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.632
+data/gtsrb/GTSRB/Final_Test/Images/06339.ppm,8,Speed limit (120km/h),7,Speed limit (100km/h),0.632
+data/gtsrb/GTSRB/Final_Test/Images/12339.ppm,22,Bumpy road,30,Beware of ice/snow,0.632
+data/gtsrb/GTSRB/Final_Test/Images/00186.ppm,18,General caution,26,Traffic signals,0.632
+data/gtsrb/GTSRB/Final_Test/Images/06550.ppm,18,General caution,26,Traffic signals,0.632
+data/gtsrb/GTSRB/Final_Test/Images/10304.ppm,1,Speed limit (30km/h),3,Speed limit (60km/h),0.632
+data/gtsrb/GTSRB/Final_Test/Images/10230.ppm,1,Speed limit (30km/h),7,Speed limit (100km/h),0.632
+data/gtsrb/GTSRB/Final_Test/Images/08371.ppm,1,Speed limit (30km/h),4,Speed limit (70km/h),0.632
+data/gtsrb/GTSRB/Final_Test/Images/10024.ppm,18,General caution,26,Traffic signals,0.632
+data/gtsrb/GTSRB/Final_Test/Images/07977.ppm,30,Beware of ice/snow,20,Dangerous curve to the right,0.632
+data/gtsrb/GTSRB/Final_Test/Images/06135.ppm,2,Speed limit (50km/h),3,Speed limit (60km/h),0.6319
+data/gtsrb/GTSRB/Final_Test/Images/05101.ppm,18,General caution,24,Road narrows on the right,0.6319
+data/gtsrb/GTSRB/Final_Test/Images/12200.ppm,18,General caution,26,Traffic signals,0.6319
+data/gtsrb/GTSRB/Final_Test/Images/00311.ppm,11,Right-of-way at the next intersection,28,Children crossing,0.6318
+data/gtsrb/GTSRB/Final_Test/Images/06498.ppm,5,Speed limit (80km/h),8,Speed limit (120km/h),0.6318
+data/gtsrb/GTSRB/Final_Test/Images/00682.ppm,35,Ahead only,9,No passing,0.6317
+data/gtsrb/GTSRB/Final_Test/Images/08263.ppm,1,Speed limit (30km/h),15,No vehicles,0.6316
+data/gtsrb/GTSRB/Final_Test/Images/00103.ppm,11,Right-of-way at the next intersection,27,Pedestrians,0.6316
+data/gtsrb/GTSRB/Final_Test/Images/10835.ppm,40,Roundabout mandatory,38,Keep right,0.6315
+data/gtsrb/GTSRB/Final_Test/Images/00734.ppm,15,No vehicles,7,Speed limit (100km/h),0.5731
+data/gtsrb/GTSRB/Final_Test/Images/06469.ppm,4,Speed limit (70km/h),7,Speed limit (100km/h),0.5424
+data/gtsrb/GTSRB/Final_Test/Images/04334.ppm,8,Speed limit (120km/h),10,No passing for vehicles over 3.5 t,0.4854
+data/gtsrb/GTSRB/Final_Test/Images/11755.ppm,22,Bumpy road,23,Slippery road,0.4412
+data/gtsrb/GTSRB/Final_Test/Images/01075.ppm,42,End of no passing by vehicles over 3.5 t,9,No passing,0.4056
+data/gtsrb/GTSRB/Final_Test/Images/08205.ppm,42,End of no passing by vehicles over 3.5 t,33,Turn right ahead,0.4051
+data/gtsrb/GTSRB/Final_Test/Images/03011.ppm,9,No passing,5,Speed limit (80km/h),0.3951
+data/gtsrb/GTSRB/Final_Test/Images/09003.ppm,14,Stop,2,Speed limit (50km/h),0.3919
+data/gtsrb/GTSRB/Final_Test/Images/11435.ppm,30,Beware of ice/snow,25,Road work,0.3881
+data/gtsrb/GTSRB/Final_Test/Images/00314.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.388
+data/gtsrb/GTSRB/Final_Test/Images/08923.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.3832
+data/gtsrb/GTSRB/Final_Test/Images/07160.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.3829
+data/gtsrb/GTSRB/Final_Test/Images/03159.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.3828
+data/gtsrb/GTSRB/Final_Test/Images/00041.ppm,30,Beware of ice/snow,25,Road work,0.3754
+data/gtsrb/GTSRB/Final_Test/Images/07090.ppm,30,Beware of ice/snow,28,Children crossing,0.3754
+data/gtsrb/GTSRB/Final_Test/Images/07737.ppm,20,Dangerous curve to the right,11,Right-of-way at the next intersection,0.3753
+data/gtsrb/GTSRB/Final_Test/Images/03745.ppm,30,Beware of ice/snow,22,Bumpy road,0.3753
+data/gtsrb/GTSRB/Final_Test/Images/02459.ppm,18,General caution,30,Beware of ice/snow,0.3753
+data/gtsrb/GTSRB/Final_Test/Images/00995.ppm,38,Keep right,2,Speed limit (50km/h),0.3751
+data/gtsrb/GTSRB/Final_Test/Images/04512.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.3751
+data/gtsrb/GTSRB/Final_Test/Images/11718.ppm,0,Speed limit (20km/h),2,Speed limit (50km/h),0.375
+data/gtsrb/GTSRB/Final_Test/Images/01906.ppm,2,Speed limit (50km/h),5,Speed limit (80km/h),0.3593
+data/gtsrb/GTSRB/Final_Test/Images/04262.ppm,7,Speed limit (100km/h),5,Speed limit (80km/h),0.3579
+data/gtsrb/GTSRB/Final_Test/Images/11258.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.3564
+data/gtsrb/GTSRB/Final_Test/Images/00247.ppm,8,Speed limit (120km/h),2,Speed limit (50km/h),0.356
+data/gtsrb/GTSRB/Final_Test/Images/05165.ppm,28,Children crossing,11,Right-of-way at the next intersection,0.3558
+data/gtsrb/GTSRB/Final_Test/Images/11520.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.3556
+data/gtsrb/GTSRB/Final_Test/Images/07941.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.3556
+data/gtsrb/GTSRB/Final_Test/Images/01853.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.3556
+data/gtsrb/GTSRB/Final_Test/Images/10398.ppm,21,Double curve,11,Right-of-way at the next intersection,0.3555
+data/gtsrb/GTSRB/Final_Test/Images/09733.ppm,4,Speed limit (70km/h),1,Speed limit (30km/h),0.3555
+data/gtsrb/GTSRB/Final_Test/Images/11633.ppm,38,Keep right,1,Speed limit (30km/h),0.3555
+data/gtsrb/GTSRB/Final_Test/Images/05639.ppm,38,Keep right,7,Speed limit (100km/h),0.3554
+data/gtsrb/GTSRB/Final_Test/Images/01005.ppm,5,Speed limit (80km/h),10,No passing for vehicles over 3.5 t,0.3554
+data/gtsrb/GTSRB/Final_Test/Images/02522.ppm,3,Speed limit (60km/h),5,Speed limit (80km/h),0.3554
+data/gtsrb/GTSRB/Final_Test/Images/05644.ppm,20,Dangerous curve to the right,22,Bumpy road,0.3552
+data/gtsrb/GTSRB/Final_Test/Images/10675.ppm,25,Road work,11,Right-of-way at the next intersection,0.3191
+data/gtsrb/GTSRB/Final_Test/Images/00501.ppm,30,Beware of ice/snow,29,Bicycles crossing,0.3187
+data/gtsrb/GTSRB/Final_Test/Images/03485.ppm,18,General caution,11,Right-of-way at the next intersection,0.3177
+data/gtsrb/GTSRB/Final_Test/Images/04993.ppm,3,Speed limit (60km/h),10,No passing for vehicles over 3.5 t,0.3156
+data/gtsrb/GTSRB/Final_Test/Images/03172.ppm,18,General caution,20,Dangerous curve to the right,0.3154
+data/gtsrb/GTSRB/Final_Test/Images/10330.ppm,18,General caution,25,Road work,0.3149
+data/gtsrb/GTSRB/Final_Test/Images/12354.ppm,26,Traffic signals,25,Road work,0.3147
+data/gtsrb/GTSRB/Final_Test/Images/04854.ppm,22,Bumpy road,23,Slippery road,0.3142
+data/gtsrb/GTSRB/Final_Test/Images/06687.ppm,20,Dangerous curve to the right,25,Road work,0.3134
+data/gtsrb/GTSRB/Final_Test/Images/07579.ppm,2,Speed limit (50km/h),12,Priority road,0.3133
+data/gtsrb/GTSRB/Final_Test/Images/07955.ppm,37,Go straight or left,2,Speed limit (50km/h),0.3129
+data/gtsrb/GTSRB/Final_Test/Images/09531.ppm,16,Vehicles over 3.5 t prohibited,5,Speed limit (80km/h),0.3127
+data/gtsrb/GTSRB/Final_Test/Images/11430.ppm,25,Road work,11,Right-of-way at the next intersection,0.3122
+data/gtsrb/GTSRB/Final_Test/Images/03779.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.3122
+data/gtsrb/GTSRB/Final_Test/Images/10627.ppm,11,Right-of-way at the next intersection,25,Road work,0.3121
+data/gtsrb/GTSRB/Final_Test/Images/05507.ppm,25,Road work,18,General caution,0.312
+data/gtsrb/GTSRB/Final_Test/Images/06984.ppm,5,Speed limit (80km/h),1,Speed limit (30km/h),0.312
+data/gtsrb/GTSRB/Final_Test/Images/04898.ppm,40,Roundabout mandatory,1,Speed limit (30km/h),0.3119
+data/gtsrb/GTSRB/Final_Test/Images/07855.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.3118
+data/gtsrb/GTSRB/Final_Test/Images/09781.ppm,18,General caution,25,Road work,0.3117
+data/gtsrb/GTSRB/Final_Test/Images/01910.ppm,22,Bumpy road,25,Road work,0.3117
+data/gtsrb/GTSRB/Final_Test/Images/00048.ppm,18,General caution,31,Wild animals crossing,0.3117
+data/gtsrb/GTSRB/Final_Test/Images/07396.ppm,17,No entry,2,Speed limit (50km/h),0.3116
+data/gtsrb/GTSRB/Final_Test/Images/02863.ppm,23,Slippery road,28,Children crossing,0.3116
+data/gtsrb/GTSRB/Final_Test/Images/08052.ppm,18,General caution,25,Road work,0.3116
+data/gtsrb/GTSRB/Final_Test/Images/11647.ppm,24,Road narrows on the right,26,Traffic signals,0.3116
+data/gtsrb/GTSRB/Final_Test/Images/09303.ppm,18,General caution,25,Road work,0.3116
+data/gtsrb/GTSRB/Final_Test/Images/09239.ppm,22,Bumpy road,25,Road work,0.3116
+data/gtsrb/GTSRB/Final_Test/Images/05455.ppm,26,Traffic signals,28,Children crossing,0.3115
+data/gtsrb/GTSRB/Final_Test/Images/00459.ppm,6,End of speed limit (80km/h),5,Speed limit (80km/h),0.3115
+data/gtsrb/GTSRB/Final_Test/Images/06910.ppm,7,Speed limit (100km/h),2,Speed limit (50km/h),0.3115
+data/gtsrb/GTSRB/Final_Test/Images/05272.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.3114
+data/gtsrb/GTSRB/Final_Test/Images/01884.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.3114
+data/gtsrb/GTSRB/Final_Test/Images/06871.ppm,26,Traffic signals,18,General caution,0.3114
+data/gtsrb/GTSRB/Final_Test/Images/11990.ppm,11,Right-of-way at the next intersection,25,Road work,0.3114
+data/gtsrb/GTSRB/Final_Test/Images/10776.ppm,35,Ahead only,1,Speed limit (30km/h),0.3114
+data/gtsrb/GTSRB/Final_Test/Images/07987.ppm,19,Dangerous curve to the left,31,Wild animals crossing,0.3114
+data/gtsrb/GTSRB/Final_Test/Images/02635.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.3114
+data/gtsrb/GTSRB/Final_Test/Images/01507.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.3113
+data/gtsrb/GTSRB/Final_Test/Images/10497.ppm,3,Speed limit (60km/h),2,Speed limit (50km/h),0.3113
+data/gtsrb/GTSRB/Final_Test/Images/11829.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.3113
+data/gtsrb/GTSRB/Final_Test/Images/05753.ppm,5,Speed limit (80km/h),2,Speed limit (50km/h),0.3113
+data/gtsrb/GTSRB/Final_Test/Images/06032.ppm,18,General caution,25,Road work,0.3113
+data/gtsrb/GTSRB/Final_Test/Images/06002.ppm,0,Speed limit (20km/h),1,Speed limit (30km/h),0.3113
+data/gtsrb/GTSRB/Final_Test/Images/00817.ppm,8,Speed limit (120km/h),5,Speed limit (80km/h),0.3113
+data/gtsrb/GTSRB/Final_Test/Images/04643.ppm,19,Dangerous curve to the left,23,Slippery road,0.3112
+data/gtsrb/GTSRB/Final_Test/Images/05319.ppm,18,General caution,28,Children crossing,0.3112
+data/gtsrb/GTSRB/Final_Test/Images/06324.ppm,6,End of speed limit (80km/h),4,Speed limit (70km/h),0.3112
+data/gtsrb/GTSRB/Final_Test/Images/03198.ppm,1,Speed limit (30km/h),2,Speed limit (50km/h),0.3112
+data/gtsrb/GTSRB/Final_Test/Images/06036.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.3112
+data/gtsrb/GTSRB/Final_Test/Images/10877.ppm,2,Speed limit (50km/h),1,Speed limit (30km/h),0.3112
+data/gtsrb/GTSRB/Final_Test/Images/02632.ppm,1,Speed limit (30km/h),5,Speed limit (80km/h),0.3112

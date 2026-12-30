@@ -1,0 +1,60 @@
+{
+  "model": "cnn",
+  "test_images": 12630,
+  "errors": 976,
+  "mean_confidence_correct": 0.9833768010139465,
+  "mean_confidence_wrong": 0.7693967819213867,
+  "errors_with_confidence_above_0.9": 366,
+  "error_rate_by_brightness": [
+    {
+      "bucket": "very dark (<50)",
+      "images": 3717,
+      "errors": 328,
+      "error_rate": 0.0882
+    },
+    {
+      "bucket": "dark (50-100)",
+      "images": 4793,
+      "errors": 335,
+      "error_rate": 0.0699
+    },
+    {
+      "bucket": "medium (100-150)",
+      "images": 2940,
+      "errors": 215,
+      "error_rate": 0.0731
+    },
+    {
+      "bucket": "bright (>150)",
+      "images": 1180,
+      "errors": 98,
+      "error_rate": 0.0831
+    }
+  ],
+  "error_rate_by_original_size": [
+    {
+      "bucket": "tiny (<30 px)",
+      "images": 1354,
+      "errors": 161,
+      "error_rate": 0.1189
+    },
+    {
+      "bucket": "small (30-40 px)",
+      "images": 4191,
+      "errors": 327,
+      "error_rate": 0.078
+    },
+    {
+      "bucket": "medium (40-60 px)",
+      "images": 4434,
+      "errors": 278,
+      "error_rate": 0.0627
+    },
+    {
+      "bucket": "large (>=60 px)",
+      "images": 2651,
+      "errors": 210,
+      "error_rate": 0.0792
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "model": "svm",
+  "test_images": 12630,
+  "errors": 1418,
+  "mean_confidence_correct": 0.6410085125870875,
+  "mean_confidence_wrong": 0.6239778375562052,
+  "errors_with_confidence_above_0.9": 0,
+  "error_rate_by_brightness": [
+    {
+      "bucket": "very dark (<50)",
+      "images": 3717,
+      "errors": 486,
+      "error_rate": 0.1308
+    },
+    {
+      "bucket": "dark (50-100)",
+      "images": 4793,
+      "errors": 571,
+      "error_rate": 0.1191
+    },
+    {
+      "bucket": "medium (100-150)",
+      "images": 2940,
+      "errors": 257,
+      "error_rate": 0.0874
+    },
+    {
+      "bucket": "bright (>150)",
+      "images": 1180,
+      "errors": 104,
+      "error_rate": 0.0881
+    }
+  ],
+  "error_rate_by_original_size": [
+    {
+      "bucket": "tiny (<30 px)",
+      "images": 1354,
+      "errors": 318,
+      "error_rate": 0.2349
+    },
+    {
+      "bucket": "small (30-40 px)",
+      "images": 4191,
+      "errors": 575,
+      "error_rate": 0.1372
+    },
+    {
+      "bucket": "medium (40-60 px)",
+      "images": 4434,
+      "errors": 336,
+      "error_rate": 0.0758
+    },
+    {
+      "bucket": "large (>=60 px)",
+      "images": 2651,
+      "errors": 189,
+      "error_rate": 0.0713
+    }
+  ]
+}
